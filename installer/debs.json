@@ -1,0 +1,602 @@
+{
+  "libassuan-dev": [
+    "main/liba/libassuan/libassuan-dev_2.5.5-1build1_amd64.deb",
+    "a9a82e4d7949c701ba80cc677041adf974a71c1b7e8c029de14e871bfb4850d5"
+  ],
+  "libbsd-dev": [
+    "main/libb/libbsd/libbsd-dev_0.11.5-1_amd64.deb",
+    "16f20fc8f05bdb68b0db046a4f91dfe664d91409bc4e196b302ab5432bce5022"
+  ],
+  "libgpg-error-dev": [
+    "main/libg/libgpg-error/libgpg-error-dev_1.43-3_amd64.deb",
+    "1ec258b31df44b190eb3029276a633f1dfdd13708116399147f0a78908840358"
+  ],
+  "libmd-dev": [
+    "main/libm/libmd/libmd-dev_1.0.4-1build1_amd64.deb",
+    "a2cefd3f43134c7e662b43d5da1bc42bb80927032f3a142da845939d09288bc5"
+  ],
+  "python3-bcrypt": [
+    "main/p/python-bcrypt/python3-bcrypt_3.2.0-1build1_amd64.deb",
+    "43592cd6d90570cf8e0bf6c99d8fc7a24dc95059b73795d8b4599592ddf39706"
+  ],
+  "python3-defusedxml": [
+    "main/d/defusedxml/python3-defusedxml_0.7.1-1_all.deb",
+    "5421c824bf1337661e3ed7044805f622bcf57555118b1aa9ece65cf5ee88c376"
+  ],
+  "python3-nacl": [
+    "main/p/python-nacl/python3-nacl_1.5.0-2_amd64.deb",
+    "39e3b67ed370c8d22b9bfbc49e9938c749d9a0dfeb2e13694e162c712a308fb5"
+  ],
+  "python3-pbr": [
+    "main/p/python-pbr/python3-pbr_5.8.0-0ubuntu1_all.deb",
+    "b2e2642d792e443aa1b0ac5b23180be81bcba45d1846d98a0d0e459ee69484f3"
+  ],
+  "freeglut3-dev": [
+    "universe/f/freeglut/freeglut3-dev_2.8.1-6_amd64.deb",
+    "bcbf6eae9d0659593b8038eec368fbde1aa1c11916b876162f925f7a55d40681"
+  ],
+  "gazebo": [
+    "universe/g/gazebo/gazebo_11.10.2%2bdfsg-1_amd64.deb",
+    "c82bb054bd44e07e1830b23cab57faf3f4bb27b2612fa532a773733d71e0e35a"
+  ],
+  "gazebo-common": [
+    "universe/g/gazebo/gazebo-common_11.10.2%2bdfsg-1_all.deb",
+    "27d0baa5e38012d268f0b7010217935ba35930bc5bd5241995d1e62edb032fba"
+  ],
+  "gazebo-plugin-base": [
+    "universe/g/gazebo/gazebo-plugin-base_11.10.2%2bdfsg-1_amd64.deb",
+    "2580e4d33f129a227640095ba5bf89b2b536aa71917be20a1337860a6d2700f7"
+  ],
+  "joystick": [
+    "universe/j/joystick/joystick_1.7.1-1build2_amd64.deb",
+    "4aa5033dd9a01d61aeed37fa46b771b35a000f008050beaf2ad2f0a5049c7ec1"
+  ],
+  "libccd-dev": [
+    "universe/libc/libccd/libccd-dev_2.1-2_amd64.deb",
+    "6a6de0ce80176670139b9f60f53b406efc419057b2aa713f416d6da4c33e1a42"
+  ],
+  "libccd2": [
+    "universe/libc/libccd/libccd2_2.1-2_amd64.deb",
+    "3878235dcd395ec32990d6aaee1985d7dd274347411f50c3b469b80970a3727c"
+  ],
+  "libdart-collision-bullet6.12": [
+    "universe/d/dart/libdart-collision-bullet6.12_6.12.1%2bdfsg4-11build2_amd64.deb",
+    "96eb84fe9390b3a73d13fbc7af171dad8f4ea41f4bb32da282a99bafcaa47dba"
+  ],
+  "libdart-dev": [
+    "universe/d/dart/libdart-dev_6.12.1%2bdfsg4-11build2_amd64.deb",
+    "a490773c4d05a2248eb88415080859543f22d8534cefc4bb411bd6c363ce1b2b"
+  ],
+  "libdart-external-convhull-3d-dev": [
+    "universe/d/dart/libdart-external-convhull-3d-dev_6.12.1%2bdfsg4-11build2_amd64.deb",
+    "a61909d1ec87c785948619e7479d4f99eec3f86b9c91e065115558610c335845"
+  ],
+  "libdart-external-odelcpsolver-dev": [
+    "universe/d/dart/libdart-external-odelcpsolver-dev_6.12.1%2bdfsg4-11build2_amd64.deb",
+    "93df2e9a511efd76590ca83b41501c100d35a9c017e68e6c8e0ebdb8d4ee3161"
+  ],
+  "libdart-external-odelcpsolver6.12": [
+    "universe/d/dart/libdart-external-odelcpsolver6.12_6.12.1%2bdfsg4-11build2_amd64.deb",
+    "cc2a0eeddc48907ebb2c0314156a84cd963d5e4e82d2367b4a3789446fa8a767"
+  ],
+  "libdart-utils6.12": [
+    "universe/d/dart/libdart-utils6.12_6.12.1%2bdfsg4-11build2_amd64.deb",
+    "3b6eedd3960f772db14b9bc50fcb711c1b4d500c73038273a1bdea1cbd8a4117"
+  ],
+  "libdart6.12": [
+    "universe/d/dart/libdart6.12_6.12.1%2bdfsg4-11build2_amd64.deb",
+    "0e72d01c0049e2cc93b76ed79758bf3c7261b3a1faf520dbfeebd7b21c689d1e"
+  ],
+  "libdlt2": [
+    "universe/d/dlt-daemon/libdlt2_2.18.6-2_amd64.deb",
+    "d404228bc27f71c5ed5c1f7991acabad3c21393b5a6ae4c064544f56727e50cc"
+  ],
+  "libev4": [
+    "universe/libe/libev/libev4_4.33-1_amd64.deb",
+    "4bd023c00db3f24ea36c10124c75e9d6585f731577026234b202cebc800e1b2a"
+  ],
+  "libfcl-dev": [
+    "universe/f/fcl/libfcl-dev_0.7.0-3_amd64.deb",
+    "56cb47b6e9830600748406c6a207a0638621913df858d71dfd288ec1db0be58e"
+  ],
+  "libfcl0.7": [
+    "universe/f/fcl/libfcl0.7_0.7.0-3_amd64.deb",
+    "0828a03dc116eb1fa3245b017b392880b6c118ae26da3374b3aa52b8cda15e06"
+  ],
+  "libgazebo-dev": [
+    "universe/g/gazebo/libgazebo-dev_11.10.2%2bdfsg-1_amd64.deb",
+    "17fad822fb7651e60ba3cb64417f38a561d028249f492cbecdc8efcab3bc8976"
+  ],
+  "libgazebo11": [
+    "universe/g/gazebo/libgazebo11_11.10.2%2bdfsg-1_amd64.deb",
+    "41f82b0aa23350bff0334a7a02f19572c6b8a32ddacb4b237c76a64ae257f88d"
+  ],
+  "libgts-dev": [
+    "universe/g/gts/libgts-dev_0.7.6%2bdarcs121130-5_amd64.deb",
+    "26a052aafcffb408739a08ebccdda30ed68b7c73e54b01a468982c57ac6c3428"
+  ],
+  "libignition-common3-3": [
+    "universe/i/ignition-common3/libignition-common3-3_3.14.0%2bdfsg-5_amd64.deb",
+    "17d228420fa2fa464c64b926e0357073798a0946e83a7087eb0dc8f5994bf670"
+  ],
+  "libignition-common3-av-dev": [
+    "universe/i/ignition-common3/libignition-common3-av-dev_3.14.0%2bdfsg-5_amd64.deb",
+    "ff3588417be06028a8a7fc64a1e894619397073b2d18d48230a3cee71d723c8b"
+  ],
+  "libignition-common3-av3": [
+    "universe/i/ignition-common3/libignition-common3-av3_3.14.0%2bdfsg-5_amd64.deb",
+    "e5a869cae69c623564958d677be2da850d0da2e16c6c9c983df2202122fe0f91"
+  ],
+  "libignition-common3-core-dev": [
+    "universe/i/ignition-common3/libignition-common3-core-dev_3.14.0%2bdfsg-5_amd64.deb",
+    "4651325acb8eacb72df1e11b5e4f1cc167fdf19268db735cebae8e2cbb4d8f1b"
+  ],
+  "libignition-common3-dev": [
+    "universe/i/ignition-common3/libignition-common3-dev_3.14.0%2bdfsg-5_amd64.deb",
+    "429c5eba412d471687dde063b7e742fa41107bce2006257e134050e8e6ebc773"
+  ],
+  "libignition-common3-events3": [
+    "universe/i/ignition-common3/libignition-common3-events3_3.14.0%2bdfsg-5_amd64.deb",
+    "3be2b953218aa7ff6827730e40c2150db139b12168692745e817a57e4616c11e"
+  ],
+  "libignition-common3-graphics-dev": [
+    "universe/i/ignition-common3/libignition-common3-graphics-dev_3.14.0%2bdfsg-5_amd64.deb",
+    "9ee166d02596fd16ea40628ff22bdd82d641863fd7dbd0d965ab313edcf74fc2"
+  ],
+  "libignition-common3-graphics3": [
+    "universe/i/ignition-common3/libignition-common3-graphics3_3.14.0%2bdfsg-5_amd64.deb",
+    "f367bf804ec4588f621ab454d5eba79dc09721254bef4078ec476ecd2a93cfd9"
+  ],
+  "libignition-common3-profiler3": [
+    "universe/i/ignition-common3/libignition-common3-profiler3_3.14.0%2bdfsg-5_amd64.deb",
+    "075271828157d8d143c71f315491a83ae92a654d642c899ee63959b8b4a3e058"
+  ],
+  "libignition-fuel-tools4-4": [
+    "universe/i/ignition-fuel-tools4/libignition-fuel-tools4-4_4.4.0%2bds-3build1_amd64.deb",
+    "b66a14308d509364af9d0ae126032c77f9ff843911e9caeb2cf306cce20568dc"
+  ],
+  "libignition-fuel-tools4-dev": [
+    "universe/i/ignition-fuel-tools4/libignition-fuel-tools4-dev_4.4.0%2bds-3build1_amd64.deb",
+    "ae69481e3cacd3d697360d37cf9aede409c935393c7c1dd899456489c00079ed"
+  ],
+  "libignition-msgs5-5": [
+    "universe/i/ignition-msgs5/libignition-msgs5-5_5.8.1%2bds-2_amd64.deb",
+    "b3d6ed9ea6718fa2e9cc941dfcc1ba645ae438bd5346958e5c4e91dca689e28b"
+  ],
+  "libignition-msgs5-dev": [
+    "universe/i/ignition-msgs5/libignition-msgs5-dev_5.8.1%2bds-2_amd64.deb",
+    "cf4f95d515838419eb4add52f06544534f6bcc0193be33aac976d21697de2632"
+  ],
+  "libignition-transport8-8": [
+    "universe/i/ignition-transport8/libignition-transport8-8_8.2.1%2bds-2_amd64.deb",
+    "710188604e80b91114bf3e92a7bf5f393551c3b9a8ef8ddf720d3471244c817c"
+  ],
+  "libignition-transport8-dev": [
+    "universe/i/ignition-transport8/libignition-transport8-dev_8.2.1%2bds-2_amd64.deb",
+    "2f5a764a67de90a09b3fc47237143aa5dca149d41ac6113f3a466fd9bf0ebe19"
+  ],
+  "libjxr0": [
+    "universe/j/jxrlib/libjxr0_1.2%7egit20170615.f752187-5_amd64.deb",
+    "7d81ec372cd4b7e1e319b9a02d5eead2674d19fec6674b63bf1476a9b54d0cc2"
+  ],
+  "liblog4cxx-dev": [
+    "universe/l/log4cxx/liblog4cxx-dev_0.12.1-4_amd64.deb",
+    "d17bc7d3f33d39d101cc79262f2412917ee653905dd33e86474ef865681a53a2"
+  ],
+  "liblog4cxx12": [
+    "universe/l/log4cxx/liblog4cxx12_0.12.1-4_amd64.deb",
+    "f0c78da005e25ab95365529f4920c7a9727751606d8367b032c9df69768cee2c"
+  ],
+  "libnorm-dev": [
+    "universe/n/norm/libnorm-dev_1.5.9%2bdfsg-2_amd64.deb",
+    "b286f251528030761b96d4233bf4b27ce24cd7f700169e4b4aa6cf2ae7da5fd6"
+  ],
+  "liboctomap-dev": [
+    "universe/o/octomap/liboctomap-dev_1.9.7%2bdfsg-3_amd64.deb",
+    "09e53db4b356adcdfa156008b4c39d090dca3aec294465707c6cf6bc5710c894"
+  ],
+  "liboctomap1.9": [
+    "universe/o/octomap/liboctomap1.9_1.9.7%2bdfsg-3_amd64.deb",
+    "8ff6be1d139d6c049556bc7efd9d5bddb3c03357e3fd49da6fc4eba4532c5494"
+  ],
+  "libode-dev": [
+    "universe/o/ode/libode-dev_0.16.2-1_amd64.deb",
+    "c1d7d3a5933c24716e1895208f914a8894166f63d6ed3e036c74bb43ffd59375"
+  ],
+  "libode8": [
+    "universe/o/ode/libode8_0.16.2-1_amd64.deb",
+    "c8ff1a3aef667953b668c96453263a66b42baacdb0d073991e22bb658d3bca30"
+  ],
+  "libogre-1.9-dev": [
+    "universe/o/ogre-1.9/libogre-1.9-dev_1.9.0%2bdfsg1-12.1ubuntu1_amd64.deb",
+    "efe8152d85b0c9484a6f43f03a0821d64cec837c2a3b982b469cabb6d128afa0"
+  ],
+  "libogre-1.9.0v5": [
+    "universe/o/ogre-1.9/libogre-1.9.0v5_1.9.0%2bdfsg1-12.1ubuntu1_amd64.deb",
+    "96a58c51ca69959dc8fd2b4b929b080665f3a916bf91dfb0f6ac82ede12593e7"
+  ],
+  "libomp-dev": [
+    "universe/l/llvm-defaults/libomp-dev_14.0-55%7eexp2_amd64.deb",
+    "445f75e6fd75fe5606e7a2855b8bf13ddb4301ae4ed6d364d30b5e403f86e634"
+  ],
+  "libompl-dev": [
+    "universe/o/ompl/libompl-dev_1.5.2%2bds1-1_amd64.deb",
+    "be2e81f4bfbb62e235e5247fa19337c18d6ff9f9143a9cbec3bac4d70ad56384"
+  ],
+  "libompl16": [
+    "universe/o/ompl/libompl16_1.5.2%2bds1-1_amd64.deb",
+    "eb0d234b4b08c5d77d860dfabb6f226c2e287136a46a57e8df6a653a279acc5f"
+  ],
+  "libpgm-dev": [
+    "universe/libp/libpgm/libpgm-dev_5.3.128%7edfsg-2_amd64.deb",
+    "1b35994a72c9de66be8a36b705b08e77d62b1fb02c3b45cedf57ea266c5619ed"
+  ],
+  "libpoco-dev": [
+    "universe/p/poco/libpoco-dev_1.11.0-3_amd64.deb",
+    "b4a49bcbdf5d3e9d7508496ce5681f8c7a024451d2cd1e43aca010121b19d310"
+  ],
+  "libpocofoundation80": [
+    "universe/p/poco/libpocofoundation80_1.11.0-3_amd64.deb",
+    "f3b09d22d0657fd6447eb3eba64c0827d3c3eb8a9f4a96493a9267659c606727"
+  ],
+  "libpoconet80": [
+    "universe/p/poco/libpoconet80_1.11.0-3_amd64.deb",
+    "ffcea3dd95a4469ea7abc821c18f00ff12202af66bc42fe6cd239a0b91756bfe"
+  ],
+  "libqt5svg5": [
+    "universe/q/qtsvg-opensource-src/libqt5svg5_5.15.3-1_amd64.deb",
+    "7c27f9f6002ed5cb13f86bbc053e50e484d779b0217de7ceec2780becc33be33"
+  ],
+  "libqt5svg5-dev": [
+    "universe/q/qtsvg-opensource-src/libqt5svg5-dev_5.15.3-1_amd64.deb",
+    "752a1c4b65cea86093ff8a345e3deb6a1aef3d4e44ac35ccbcb42097ad277928"
+  ],
+  "libqt5websockets5": [
+    "universe/q/qtwebsockets-opensource-src/libqt5websockets5_5.15.3-1_amd64.deb",
+    "eaa9ccfca847993961d3306f4083ff4bb0645ddb2ac2ff4f3eefb907b22eba6a"
+  ],
+  "libqt5websockets5-dev": [
+    "universe/q/qtwebsockets-opensource-src/libqt5websockets5-dev_5.15.3-1_amd64.deb",
+    "eca5ad3cc325be1ea8f145a5732801a47ddebb523851ab0bc53e073799b692f7"
+  ],
+  "libqt5x11extras5": [
+    "universe/q/qtx11extras-opensource-src/libqt5x11extras5_5.15.3-1_amd64.deb",
+    "ff649bca1fbcf018bf6555dbc501709ff8dfb86d17c4add0d0e10648f39ceca9"
+  ],
+  "libqt5x11extras5-dev": [
+    "universe/q/qtx11extras-opensource-src/libqt5x11extras5-dev_5.15.3-1_amd64.deb",
+    "defa479b19c0d1ccffbf2aef4912b0c838816177f98f683b5267c037314a7b45"
+  ],
+  "libqtav-dev": [
+    "universe/q/qtav/libqtav-dev_1.13.0%2bds-4build1_amd64.deb",
+    "43820ee8031346963233bf576a2312e7722c256797a3b62d9e1658f48e05cdbb"
+  ],
+  "libqtav1": [
+    "universe/q/qtav/libqtav1_1.13.0%2bds-4build1_amd64.deb",
+    "bfdda501dc1b03f0a7a382d7e35962ed2136dfc2f2937874dcb3587e12eb8c1d"
+  ],
+  "libqtavwidgets1": [
+    "universe/q/qtav/libqtavwidgets1_1.13.0%2bds-4build1_amd64.deb",
+    "1e781c7a24152a04ae0632789c7ef088b8cf51ec3586f16a16202858e27a9fbf"
+  ],
+  "libqtpropertybrowser5": [
+    "universe/c/camitk/libqtpropertybrowser5_5.0.2-3_amd64.deb",
+    "42306973139600b01e6701e1fc93c46c07ebaa8c10bee0ea540349edb52691e5"
+  ],
+  "libqwt-qt5-6": [
+    "universe/q/qwt/libqwt-qt5-6_6.1.4-2_amd64.deb",
+    "996d6b95805500ee42e2a0b7dad41579de79358e59e4ea0a4d0ec4e962841490"
+  ],
+  "libqwt-qt5-dev": [
+    "universe/q/qwt/libqwt-qt5-dev_6.1.4-2_amd64.deb",
+    "0518b871c6773697f8820863bf778f91fe0af4f66f8556e6c9c5255dcdcaedff"
+  ],
+  "libsdformat9-9": [
+    "universe/s/sdformat9/libsdformat9-9_9.7.0%2bds-1_amd64.deb",
+    "cafa29b744ac233b30722a4dfa68bf3299ad4adaad7b679cceea03aa0cc0c071"
+  ],
+  "libsdformat9-dev": [
+    "universe/s/sdformat9/libsdformat9-dev_9.7.0%2bds-1_amd64.deb",
+    "7dc9fee37371aa34c198c80407990f4bfe77fe4ef752ca089ebc47ed8ed06bb7"
+  ],
+  "libsimbody-dev": [
+    "universe/s/simbody/libsimbody-dev_3.6.1%2bdfsg-7build1_amd64.deb",
+    "0ba9f0b7bab19cab002fe6c1e22a9ce736c084e5266bbf7a42b297fc677af39f"
+  ],
+  "libsimbody3.6": [
+    "universe/s/simbody/libsimbody3.6_3.6.1%2bdfsg-7build1_amd64.deb",
+    "c9e4b256a278a52a5d0a8a598a8be177956a92e480906b24278c4ec075368821"
+  ],
+  "libspnav-dev": [
+    "universe/libs/libspnav/libspnav-dev_0.2.3-1_amd64.deb",
+    "c98462620f77237b9d8013e287adc3ce9a4bc65c0c01a5faf3ad9d0d83ebf21c"
+  ],
+  "libspnav0": [
+    "universe/libs/libspnav/libspnav0_0.2.3-1_amd64.deb",
+    "068c696863e49de81b8e31894ccb5c98b38fdf6dedadf6bcebc8879949a63d73"
+  ],
+  "libtinyobjloader-dev": [
+    "universe/t/tinyobjloader/libtinyobjloader-dev_2.0.0%7erc5%2bdfsg1-5build1_amd64.deb",
+    "f8072069d5f1caf970296891a45330e97080e7dc0f64c20729445d92077246a6"
+  ],
+  "libtinyobjloader1": [
+    "universe/t/tinyobjloader/libtinyobjloader1_2.0.0%7erc5%2bdfsg1-5build1_amd64.deb",
+    "89999defb38dd9d4ae4573adfa7916a715ab58f3a9b64eadd96a6a565d1aaeba"
+  ],
+  "liburdfdom-dev": [
+    "universe/u/urdfdom/liburdfdom-dev_3.0.1-1_amd64.deb",
+    "5f7a138281a983ebb1bcb04d06e150818cd89f3a4bd4e5b54fa8ea88be06daf3"
+  ],
+  "liburdfdom-headers-dev": [
+    "universe/u/urdfdom-headers/liburdfdom-headers-dev_1.0.5-3_all.deb",
+    "f6f647646e3380cc53e84e431a99d239da147ed9a30d332d3255ef4deb0d9aaa"
+  ],
+  "liburdfdom-model-state3.0": [
+    "universe/u/urdfdom/liburdfdom-model-state3.0_3.0.1-1_amd64.deb",
+    "fd28e3a1b1d6ba4a557a57e57c309b3590b0f9ae4889b91e59f710fe32ca740c"
+  ],
+  "liburdfdom-model3.0": [
+    "universe/u/urdfdom/liburdfdom-model3.0_3.0.1-1_amd64.deb",
+    "d3d3cab6ff71673abc12c89e63ad4f1f086ab35de6383b53a33f321b00dac44d"
+  ],
+  "liburdfdom-sensor3.0": [
+    "universe/u/urdfdom/liburdfdom-sensor3.0_3.0.1-1_amd64.deb",
+    "048ee0733f64ddfa6e76529ac3e393c1790a662178fd7857bb481b9c64af9daa"
+  ],
+  "liburdfdom-tools": [
+    "universe/u/urdfdom/liburdfdom-tools_3.0.1-1_amd64.deb",
+    "fa0c18887502aa71bf8458200dad17d4669acd0cbaa0411c6dd232bb2ed63cd5"
+  ],
+  "liburdfdom-world3.0": [
+    "universe/u/urdfdom/liburdfdom-world3.0_3.0.1-1_amd64.deb",
+    "e9a215869fee633e6d652b4cbc34302cf8f818a58f7ac5db1d00e7b8d429ece6"
+  ],
+  "libwxbase3.0-0v5": [
+    "universe/w/wxwidgets3.0/libwxbase3.0-0v5_3.0.5.1%2bdfsg-4_amd64.deb",
+    "b2945e5ede5f2ff707776d08601f89c574c9a8564271d6a0692d6ee852aa0717"
+  ],
+  "libwxgtk3.0-gtk3-0v5": [
+    "universe/w/wxwidgets3.0/libwxgtk3.0-gtk3-0v5_3.0.5.1%2bdfsg-4_amd64.deb",
+    "9437595c2bda57e9e29d66c5c3ebfcada346ec7c16dfd9eba798013d7e6f71c7"
+  ],
+  "libxdo3": [
+    "universe/x/xdotool/libxdo3_3.20160805.1-4_amd64.deb",
+    "69432493950855718836e1aadc4c490c103f35b0c5dacc0e28a0f55fc21d2613"
+  ],
+  "libzip-dev": [
+    "universe/libz/libzip/libzip-dev_1.7.3-1ubuntu2_amd64.deb",
+    "51d36807943925c757b93f12b962e31940ede2d469e04ed5835705a751865fa4"
+  ],
+  "libzip4": [
+    "universe/libz/libzip/libzip4_1.7.3-1ubuntu2_amd64.deb",
+    "e129c629f11c1c6b6b8886a3562a56461e4972878c8d859a10cb8d05a08213e9"
+  ],
+  "libzmq3-dev": [
+    "universe/z/zeromq3/libzmq3-dev_4.3.4-2_amd64.deb",
+    "c6ed849e53257b52d3d9df299a698cfb37862a4ce464a803324ad00cd7d471c0"
+  ],
+  "libzzip-0-13": [
+    "universe/z/zziplib/libzzip-0-13_0.13.72%2bdfsg.1-1.1_amd64.deb",
+    "1b3d60ea09f34901b7b146efc7bc32758c85cc40f13c2fe3c82d4da9ec23a606"
+  ],
+  "pyqt5-dev-tools": [
+    "universe/p/pyqt5/pyqt5-dev-tools_5.15.6%2bdfsg-1ubuntu3_amd64.deb",
+    "46144c998e03cdad24e5a3ef842c5bae136415237e4108b0eb92b6911fba6c71"
+  ],
+  "python3-gnupg": [
+    "universe/p/python-gnupg/python3-gnupg_0.4.8-1_all.deb",
+    "58a44eaaf5fc47c4c08a0b9d44fb208618988fe28a5358e5e36d7ef6bf834b61"
+  ],
+  "python3-mock": [
+    "universe/p/python-mock/python3-mock_4.0.3-3_all.deb",
+    "e6a2c05de0803f315a1e5674047977c93eebdd2dd37edac5f3cc39288ddfe32b"
+  ],
+  "python3-nose": [
+    "universe/n/nose/python3-nose_1.3.7-8_all.deb",
+    "912e51b3328bbcf2c82fb73231949d3c0e24c0d7ab7114bfbefba574cd91c9fa"
+  ],
+  "python3-opengl": [
+    "universe/p/pyopengl/python3-opengl_3.1.5%2bdfsg-1_all.deb",
+    "5b37f32f63f7c2fdce8d6dc382ad4b3a7a56ebf01024552dcd104dcd99489192"
+  ],
+  "python3-pyassimp": [
+    "universe/a/assimp/python3-pyassimp_5.2.2%7eds0-1_all.deb",
+    "6a1e2666aa006c284d32af91420e93ac79436ada518ff663648d08908a39be4f"
+  ],
+  "python3-pygraphviz": [
+    "universe/p/python-pygraphviz/python3-pygraphviz_1.7-3build1_amd64.deb",
+    "e605f31156743e05bf6caa9572a9cb816dd17053707501fc646cd4d5c9338d51"
+  ],
+  "python3-pyqt5.qtopengl": [
+    "universe/p/pyqt5/python3-pyqt5.qtopengl_5.15.6%2bdfsg-1ubuntu3_amd64.deb",
+    "71c239f7d02dd24e0659827af2707fd37db764b1b8faba2df94e54173e5c83c7"
+  ],
+  "python3-pyqt5.qtwebkit": [
+    "universe/p/pyqt5/python3-pyqt5.qtwebkit_5.15.6%2bdfsg-1ubuntu3_amd64.deb",
+    "fe4ab60873a46053f080398acf4a4646075f7bf76a353ff77302b6d89bc8bb82"
+  ],
+  "python3-pyqtgraph": [
+    "universe/p/python-pyqtgraph/python3-pyqtgraph_0.12.4-1_all.deb",
+    "914a637612b42a8562f890b61504e67c67e1bd1de6d38ec6758105069677c906"
+  ],
+  "python3-qtpy": [
+    "universe/p/python-qtpy/python3-qtpy_2.0.0-3_all.deb",
+    "b077dec3ffb7d19cb8dcf49b92f9694a7c295b484e54a79cc90e4b27f671a9c9"
+  ],
+  "python3-qwt": [
+    "universe/p/python-qwt/python3-qwt_0.9.0-2_all.deb",
+    "ce6a81d9fd5d1355188c714f4e0af0465db16c48435f9e500d712eb1768e8014"
+  ],
+  "python3-wxgtk4.0": [
+    "universe/w/wxpython4.0/python3-wxgtk4.0_4.0.7%2bdfsg-13build1_amd64.deb",
+    "d4de631668dc09a14896cd33054d2ae5c0e01727330742b1f9ced3c81518bb09"
+  ],
+  "sbcl": [
+    "universe/s/sbcl/sbcl_2.1.11-1_amd64.deb",
+    "683c3c5e6d25fdc37de1b3fd09f1f40e2af2ede21d6de2569549d2b16776a77d"
+  ],
+  "sdformat9-sdf": [
+    "universe/s/sdformat9/sdformat9-sdf_9.7.0%2bds-1_all.deb",
+    "cb7b73ac560a48a357cb3e477da591fffd606d67e085c5eec135028471761deb"
+  ],
+  "xdotool": [
+    "universe/x/xdotool/xdotool_3.20160805.1-4_amd64.deb",
+    "93198ce669e04f9b9d79f5e5e2d0fcd89fe411e7a7ebc948e9f4cbb563f62967"
+  ],
+  "comerr-dev": [
+    "main/e/e2fsprogs/comerr-dev_2.1-1.46.5-2ubuntu1.2_amd64.deb",
+    "b1094bc872f0d1f2440f26f581e8fcad5d71dc420dd1c75018b0a9d935248577"
+  ],
+  "krb5-multidev": [
+    "main/k/krb5/krb5-multidev_1.19.2-2ubuntu0.12_amd64.deb",
+    "3c85c3c3e264d8fc773b184b51b00348b34a174d65687a78c4feb7af300aaeb9"
+  ],
+  "libapr1-dev": [
+    "main/a/apr/libapr1-dev_1.7.0-8ubuntu0.22.04.2_amd64.deb",
+    "066598583d5c1c020dd094a6e9b423bbf8665fd5b5dd61a24bcd1fb57cd071ca"
+  ],
+  "libaprutil1-dev": [
+    "main/a/apr-util/libaprutil1-dev_1.6.1-5ubuntu4.22.04.3_amd64.deb",
+    "ebf2839383117602eeda7d07b45c1bdf43f06e06a508966b684f90256d0748ab"
+  ],
+  "libbz2-dev": [
+    "main/b/bzip2/libbz2-dev_1.0.8-5ubuntu0.1_amd64.deb",
+    "7a6d810e55b250945d2dbb5f45d59551b2d50aa7ce140b6eda0928dd76ac9320"
+  ],
+  "libelf-dev": [
+    "main/e/elfutils/libelf-dev_0.186-1ubuntu0.2_amd64.deb",
+    "0bf600f11f033e482ebed4257ffcb8db67f47c24a2f9f68d2e52086e992b28bf"
+  ],
+  "libelf1": [
+    "main/e/elfutils/libelf1_0.186-1ubuntu0.2_amd64.deb",
+    "8a6e04ce4a2749b3c0938cb95064ffdf330bfeef62c8a69ba5a2391e7d1127e6"
+  ],
+  "libgpgme-dev": [
+    "main/g/gpgme1.0/libgpgme-dev_1.16.0-1.2ubuntu4.3_amd64.deb",
+    "852c101d45ed5cac78a22854c8aeaf9ccb7245823b25e0dbc2544f289d2db91f"
+  ],
+  "libgpgme11": [
+    "main/g/gpgme1.0/libgpgme11_1.16.0-1.2ubuntu4.3_amd64.deb",
+    "a479cb7c2347081db2b76000bc79d5a2d92886933b70964bdba07e87b23fe713"
+  ],
+  "libgssrpc4": [
+    "main/k/krb5/libgssrpc4_1.19.2-2ubuntu0.12_amd64.deb",
+    "39a98e547fc1066548ca1b28b62f4bbd57e1ed5727b99f5f5e6fc12da14ffbfa"
+  ],
+  "libkadm5clnt-mit12": [
+    "main/k/krb5/libkadm5clnt-mit12_1.19.2-2ubuntu0.12_amd64.deb",
+    "ad3440db11103bbea5b840a12ad567ced9ffd39a7f1225f6ba3f12e671aea750"
+  ],
+  "libkadm5srv-mit12": [
+    "main/k/krb5/libkadm5srv-mit12_1.19.2-2ubuntu0.12_amd64.deb",
+    "af36780e24c03cd87d3067b8852c3b80e6ae664335a1bc08891979820cbdc4e5"
+  ],
+  "libkdb5-10": [
+    "main/k/krb5/libkdb5-10_1.19.2-2ubuntu0.12_amd64.deb",
+    "ed1e480d1b473f05241e6baa36b51b6b1ffd345111324805b66408480c9ef025"
+  ],
+  "libkrb5-dev": [
+    "main/k/krb5/libkrb5-dev_1.19.2-2ubuntu0.12_amd64.deb",
+    "a08cc7b2d661bff12087f33c123a8889afe5788b452046cffd94e16497d6073f"
+  ],
+  "libprotobuf-dev": [
+    "main/p/protobuf/libprotobuf-dev_3.12.4-1ubuntu7.22.04.6_amd64.deb",
+    "1ac0147f49bc089cd57c8aabb78617211d950b3ba0df28ecd0f65e0515a5884a"
+  ],
+  "libprotobuf-lite23": [
+    "main/p/protobuf/libprotobuf-lite23_3.12.4-1ubuntu7.22.04.6_amd64.deb",
+    "725de8c1b36170f69bd1f1e550bbaeee1424ee7ac0d436b65e7737d074700178"
+  ],
+  "libprotoc-dev": [
+    "main/p/protobuf/libprotoc-dev_3.12.4-1ubuntu7.22.04.6_amd64.deb",
+    "3d3ddb7894aafd2db1bf437ddc353aca99d75026e71a20309ccd6025fcb48788"
+  ],
+  "libprotoc23": [
+    "main/p/protobuf/libprotoc23_3.12.4-1ubuntu7.22.04.6_amd64.deb",
+    "470ba9e90c9aeb788abf819c71f15a69605c47e6f510d56fba723e790365b6f1"
+  ],
+  "libraw20": [
+    "main/libr/libraw/libraw20_0.20.2-2ubuntu2.22.04.3_amd64.deb",
+    "f9a39aeb4daf56397f6f5c32d0143b8a7efe70539761ac35ae80ade626fa0d81"
+  ],
+  "libsodium-dev": [
+    "main/libs/libsodium/libsodium-dev_1.0.18-1ubuntu0.22.04.1_amd64.deb",
+    "e89724be580faf6db2728a79de2e9b93edfa42a8dc78f200526832563a6bb469"
+  ],
+  "python3-paramiko": [
+    "main/p/paramiko/python3-paramiko_2.9.3-0ubuntu1.3_all.deb",
+    "3afe5c037d0560fb109c621003e7eeb0e9d14064f76624de5a56c968233cfc04"
+  ],
+  "python3-pycryptodome": [
+    "main/p/pycryptodome/python3-pycryptodome_3.11.0%2bdfsg1-3ubuntu0.1_amd64.deb",
+    "e10ed01e70272d3b02d3209d7b423bfc10ea76f4358f6aed52acc051de4fa348"
+  ],
+  "libavdevice-dev": [
+    "universe/f/ffmpeg/libavdevice-dev_4.4.2-0ubuntu0.22.04.1_amd64.deb",
+    "f32a22efb293feca9f675e08bfedb9f0b324389766a64703bc820052a9a71a02"
+  ],
+  "libavfilter-dev": [
+    "universe/f/ffmpeg/libavfilter-dev_4.4.2-0ubuntu0.22.04.1_amd64.deb",
+    "93eb0ad701cf2ef42dae382917a0edbdd4567d6bb42acef79b68d109aca24457"
+  ],
+  "libcjson1": [
+    "universe/c/cjson/libcjson1_1.7.15-1ubuntu0.1_amd64.deb",
+    "da5a0b01a339c658b7b87bc951cd3c8cc35225a0054677117d4d89fe3a2a3b82"
+  ],
+  "libfreeimage-dev": [
+    "universe/f/freeimage/libfreeimage-dev_3.18.0%2bds2-6ubuntu5.1_amd64.deb",
+    "3b3cde1a902048eb565932a334f03adda03bcc36cb7c433d275d5bbe6cb1a10a"
+  ],
+  "libfreeimage3": [
+    "universe/f/freeimage/libfreeimage3_3.18.0%2bds2-6ubuntu5.1_amd64.deb",
+    "b8022b60a73b05d8d28b8c2d1d442ed2650294b8e57e9244d770a2b9c50a0e73"
+  ],
+  "libmosquitto-dev": [
+    "universe/m/mosquitto/libmosquitto-dev_2.0.11-1ubuntu1.2_amd64.deb",
+    "996be76466741ec4a8861679ab264f41a83a11d2eabaf58dc2f4207995372da4"
+  ],
+  "libmosquitto1": [
+    "universe/m/mosquitto/libmosquitto1_2.0.11-1ubuntu1.2_amd64.deb",
+    "2dcff39c976d05449e724e952619fe7b2b6dad557c50f4dd1bcc4bb2050b9cc9"
+  ],
+  "libomp-14-dev": [
+    "universe/l/llvm-toolchain-14/libomp-14-dev_14.0.0-1ubuntu1.1_amd64.deb",
+    "ce3d72f3d7c1b499b156303c8415e729fe027da7ab2f45653e92e3e64593c402"
+  ],
+  "libomp5-14": [
+    "universe/l/llvm-toolchain-14/libomp5-14_14.0.0-1ubuntu1.1_amd64.deb",
+    "7b69ec021dd19555c16e250827f57be88381ff2fff9bdbd1b3a2d25d27558cea"
+  ],
+  "libpostproc-dev": [
+    "universe/f/ffmpeg/libpostproc-dev_4.4.2-0ubuntu0.22.04.1_amd64.deb",
+    "2fac9c19bd569944ba23014634a3c9bcc67cae4e4d7b8e58b90e8376523c3f8c"
+  ],
+  "libtar-dev": [
+    "universe/libt/libtar/libtar-dev_1.2.20-8ubuntu0.22.04.1_amd64.deb",
+    "0de79d3229351b86b616965f17e8d75f64ae6429fdb564a7b53024ce82e03674"
+  ],
+  "libtar0": [
+    "universe/libt/libtar/libtar0_1.2.20-8ubuntu0.22.04.1_amd64.deb",
+    "3a13753792fff3ccaf8148b2c882dfb09f56f2272d64e90e11ddb3396b823c3b"
+  ],
+  "libwebsockets16": [
+    "universe/libw/libwebsockets/libwebsockets16_4.0.20-2ubuntu1.1_amd64.deb",
+    "fb194622e0447a1c9ee64d39e05013a88508df0c70c0ff7a44bc05aac29974e7"
+  ],
+  "mosquitto": [
+    "universe/m/mosquitto/mosquitto_2.0.11-1ubuntu1.2_amd64.deb",
+    "9e15ebab8c0a466d4c8bf6e3832f63d1ead1d9f59e93ae4950dc7736f1c0f853"
+  ],
+  "mosquitto-clients": [
+    "universe/m/mosquitto/mosquitto-clients_2.0.11-1ubuntu1.2_amd64.deb",
+    "685c9da8e29255fc8924fbabcf687b1ad49251fa3814c50fcfa6e7ec2c2d1987"
+  ],
+  "protobuf-compiler": [
+    "universe/p/protobuf/protobuf-compiler_3.12.4-1ubuntu7.22.04.6_amd64.deb",
+    "a124cc30fadf8e83f86fd7e1b9c776befd336d092bb81f95de1dc39d79b61ce7"
+  ],
+  "xvfb": [
+    "universe/x/xorg-server/xvfb_21.1.4-2ubuntu1.7%7e22.04.16_amd64.deb",
+    "f857020815dd091b4331cc45b37550a92480178c2931c76b486af2202e4271ec"
+  ]
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "name": "actionlib.tgz",
+    "target": "src/actionlib",
+    "url": "https://codeload.github.com/ros/actionlib/tar.gz/ce5635930d4083090ee1e6c4c3248daa3fb3de62",
+    "sha256": "a9236b1b20b75382713197e8db09ea2fb627b048ba007f7bb6086f9b5815a8ce"
+  },
+  {
+    "name": "bond_core.tgz",
+    "target": "src/bond_core",
+    "url": "https://codeload.github.com/ros/bond_core/tar.gz/5e299fbfc512b60434b20f2b828b44ae25697e46",
+    "sha256": "287ce463114a325d6eb173e54530318d807fdfaccf5473b66cbd39affc4ed1d7"
+  },
+  {
+    "name": "catkin.tgz",
+    "target": "src/catkin",
+    "url": "https://codeload.github.com/ros/catkin/tar.gz/fdf0b3e13e4281cf90821aeea75aa4932a7ff4f3",
+    "sha256": "06153b250e6d4659cb03b933870136d1be94780097e83a2f4fbdcf5f250867dd"
+  },
+  {
+    "name": "class_loader.tgz",
+    "target": "src/class_loader",
+    "url": "https://codeload.github.com/ros/class_loader/tar.gz/007c4e2d359bd9294671ff5605a771affebe8de6",
+    "sha256": "b0555fa5212922cd1506794aa9675d56a7e0559113f86769a8cd3df3a5b50462"
+  },
+  {
+    "name": "cmake_modules.tgz",
+    "target": "src/cmake_modules",
+    "url": "https://codeload.github.com/ros/cmake_modules/tar.gz/3f8318d8f673e619023e9a526b6ee37536be1659",
+    "sha256": "1e5302bb88abc5ad09f4b1937ad698383c12acc9da67ff472a43b5ada0f3eb9d"
+  },
+  {
+    "name": "common_msgs.tgz",
+    "target": "src/common_msgs",
+    "url": "https://codeload.github.com/ros/common_msgs/tar.gz/1230f39a7068d1d73d1039eb0eb970c922b6bcf7",
+    "sha256": "3954ed59791cf6891499760c46d231a22d54c35e705a8a96ddafb3feb2d513a5"
+  },
+  {
+    "name": "boost_sml.tgz",
+    "target": "control/src/boost_sml",
+    "url": "https://codeload.github.com/PickNikRobotics/boost_sml/tar.gz/6ac2368521a5a11ee55cfbbf11188a246a48f2f2",
+    "sha256": "203d6f7bf604aa219cb485722cbf222f73bbc7f3ba2e4cd882ff005f81643f79"
+  },
+  {
+    "name": "four_wheel_steering_msgs.tgz",
+    "target": "control/src/four_wheel_steering_msgs",
+    "url": "https://codeload.github.com/ros-drivers/four_wheel_steering_msgs/tar.gz/1bcea815f85efbfadfac41518de5f741d2c258d4",
+    "sha256": "2acf0050338b7597a0dc14e400fb5ff72331931f56f056c91e1848741a383ba9"
+  },
+  {
+    "name": "libfranka.tgz",
+    "target": "control/libfranka",
+    "url": "https://codeload.github.com/frankaemika/libfranka-release/tar.gz/343a45575e54c41500ce4061a937d5f19fea3fa9",
+    "sha256": "f3e4b86d66c03a4bc8187b8d1e7c7904e01aaf4451d1dd3dff610f7f3f400e13"
+  },
+  {
+    "name": "ros_controllers.tgz",
+    "target": "control/src/ros_controllers",
+    "url": "https://codeload.github.com/ros-controls/ros_controllers/tar.gz/c2348e85abf35cf33cf654a84d61db206abe9a73",
+    "sha256": "71d2a7c15520960c4540573d762d719e39b5436af5fd1a52c48a19b1d3c83fd9"
+  },
+  {
+    "name": "urdf_geometry_parser.tgz",
+    "target": "control/src/urdf_geometry_parser",
+    "url": "https://codeload.github.com/ros-controls/urdf_geometry_parser/tar.gz/327d2770570277c24023cb2732b93ec60423e4de",
+    "sha256": "9a7991d897720b9765d460208d692e546ecd33948cc511da8ed178facec7f7e3"
+  },
+  {
+    "name": "dynamic_reconfigure.tgz",
+    "target": "src/dynamic_reconfigure",
+    "url": "https://codeload.github.com/ros/dynamic_reconfigure/tar.gz/a70f872d7a84cd50202e096771c36e04564876d5",
+    "sha256": "c1491e2b5c2957834ea5cab6b01302ff8b33d93380fdc3985ba82d4e503e8781"
+  },
+  {
+    "name": "qt_gui_core.tgz",
+    "target": "extras/src/qt_gui_core",
+    "url": "https://codeload.github.com/ros-visualization/qt_gui_core/tar.gz/02e7378a17006961638f2ab01f58da1595bbd879",
+    "sha256": "58888c350da5df9416b559de69ca9de9beab4a8e1e37b5b1149957bf2c73dd5a"
+  },
+  {
+    "name": "rqt.tgz",
+    "target": "extras/src/rqt",
+    "url": "https://codeload.github.com/ros-visualization/rqt/tar.gz/c532cc7fe06318f0277caedc4be866dada63160f",
+    "sha256": "f31a3da9d59e1f351203680c4d3500a5c386481080bdfbd50a2a9092fee73cc3"
+  },
+  {
+    "name": "rqt_graph.tgz",
+    "target": "extras/src/rqt_graph",
+    "url": "https://codeload.github.com/ros-visualization/rqt_graph/tar.gz/f963f0fe020e254139aaf9ccbcd8638e0437aa49",
+    "sha256": "41442285a142ae0185edcd68a70a99a18289ac8c216d475d8616c81cea4eaa30"
+  },
+  {
+    "name": "zcm.tgz",
+    "target": "extras/zcm",
+    "url": "https://codeload.github.com/ZeroCM/zcm/tar.gz/3ce9055cc8bd4399461276254ad7926ed45b0649",
+    "sha256": "f68da2d17ac1e9fafe081bfbf4fb6d2daec03edc199fcd73b80dcaf9714896c0"
+  },
+  {
+    "name": "gencpp.tgz",
+    "target": "src/gencpp",
+    "url": "https://codeload.github.com/ros/gencpp/tar.gz/cc7e11cf67ec5c5f49b1d539e80475073f3864b4",
+    "sha256": "caf07c12b07caa73fda316f4933a4eb3563a9eb177b2621329cdff2aae26a8e7"
+  },
+  {
+    "name": "geneus.tgz",
+    "target": "src/geneus",
+    "url": "https://codeload.github.com/jsk-ros-pkg/geneus/tar.gz/ec388e279ce4fd52ec78a4144ba52014ab4dd824",
+    "sha256": "55ff1afa27f5ceac2eb0967d81e800adf1cb16f06022528b10e2ce4ce5bc3d85"
+  },
+  {
+    "name": "genlisp.tgz",
+    "target": "src/genlisp",
+    "url": "https://codeload.github.com/ros/genlisp/tar.gz/3ac633abacdf5ab321d23ed013c7d5b7da97736d",
+    "sha256": "f1feaa26a69c06c0ce339c329a809b2b1c0ab0a7b4c4c179fe88b8e238dc2310"
+  },
+  {
+    "name": "genmsg.tgz",
+    "target": "src/genmsg",
+    "url": "https://codeload.github.com/ros/genmsg/tar.gz/393871225e1458d2a8db41761759e57ca01a1801",
+    "sha256": "70355bb8f458c962a3e3dfbb736bcb0879448293db7eb5cfb0963206afdd419c"
+  },
+  {
+    "name": "gennodejs.tgz",
+    "target": "src/gennodejs",
+    "url": "https://codeload.github.com/sloretz/gennodejs-release/tar.gz/4c9b60d1dbe17f4da9a4d63523d7df91fc92f8ef",
+    "sha256": "fb8ba5615c2518f81ad3bb902eb5bc68f7439d6a2544738f24873783743417aa"
+  },
+  {
+    "name": "genpy.tgz",
+    "target": "src/genpy",
+    "url": "https://codeload.github.com/ros/genpy/tar.gz/323d861c512ba912a8c7e842647fe2d9657fd15b",
+    "sha256": "b3ec60b27ebb6a15747a483227c330c7b90e7c738572039009b8c06a523aa83e"
+  },
+  {
+    "name": "angles.tgz",
+    "target": "gui/src/angles",
+    "url": "https://codeload.github.com/ros/angles/tar.gz/d2f5e3c0d09d52c28b982723f5d4d1b106babe94",
+    "sha256": "8702fad000ba0eb4328f685556486b77ee5637247a1d5f8944562e8662be6207"
+  },
+  {
+    "name": "diagnostics.tgz",
+    "target": "gui/src/diagnostics",
+    "url": "https://codeload.github.com/ros/diagnostics/tar.gz/43557d53cd1073d01affc1ad5dd10a3eb9cd8782",
+    "sha256": "37fc1093dcf03051c5d166d847e3f9b753fa1779c0bd1dc8e55db7c74dd4314f"
+  },
+  {
+    "name": "gazebo_ros_pkgs.tgz",
+    "target": "gui/src/gazebo_ros_pkgs",
+    "url": "https://codeload.github.com/ros-simulation/gazebo_ros_pkgs/tar.gz/cd9cc952402375be5f274f39b29399c4087aa839",
+    "sha256": "3cab5f41925e2ac6d35c50e4fd45ed028483769e59c5db5006e62c6fbd1a4e4a"
+  },
+  {
+    "name": "geometric_shapes.tgz",
+    "target": "gui/src/geometric_shapes",
+    "url": "https://codeload.github.com/ros-planning/geometric_shapes/tar.gz/4156e40c3d6aba13d71d149ce7522b3a75bc158b",
+    "sha256": "25ce545540bc43dfc21e2d9d4493bf63b7d56cabbeef97ef542a9514794cc05b"
+  },
+  {
+    "name": "geometry.tgz",
+    "target": "gui/src/geometry",
+    "url": "https://codeload.github.com/ros/geometry/tar.gz/faeeae78261896159072ca08270491e7f4aed3e5",
+    "sha256": "9ef18d76bbe9c0a8d3c2ae3d7e55c254fb39d3c9be59a57b3b6c2587b9e18cfe"
+  },
+  {
+    "name": "geometry2.tgz",
+    "target": "gui/src/geometry2",
+    "url": "https://codeload.github.com/ros/geometry2/tar.gz/40ce3df158c80cc4ac5edc5b1c22fe833d0cbc4c",
+    "sha256": "109089d0a3bcc69a7012eb47bdf90c66eef978b7281a6bfc3c2cb7cd62bb1544"
+  },
+  {
+    "name": "image_common.tgz",
+    "target": "gui/src/image_common",
+    "url": "https://codeload.github.com/ros-perception/image_common/tar.gz/5559cc5ff15c4e94bef7912eabe5e330de62475c",
+    "sha256": "e39a38caf3a69bcec6df8b2c945ea7dde8cb6411d31996a4afd8545591df416b"
+  },
+  {
+    "name": "interactive_markers.tgz",
+    "target": "gui/src/interactive_markers",
+    "url": "https://codeload.github.com/ros-visualization/interactive_markers/tar.gz/51e6b1c83c376affacad897fa9c6f723ea2c6cd5",
+    "sha256": "9dc0c4001e53b07ebf2ed4a5623e76d7cf7ec70e1a75a8fbbc02647b97c0bf0e"
+  },
+  {
+    "name": "kdl_parser.tgz",
+    "target": "gui/src/kdl_parser",
+    "url": "https://codeload.github.com/ros/kdl_parser/tar.gz/74d4ee3bc6938de8ae40a700997baef06114ea1b",
+    "sha256": "924aa9cbaa8530615484d5c3a1dc78a01504cac685a62a14165b2be200273d97"
+  },
+  {
+    "name": "laser_geometry.tgz",
+    "target": "gui/src/laser_geometry",
+    "url": "https://codeload.github.com/ros-perception/laser_geometry/tar.gz/1dd8476f543427f0a82ce952bd13f9870c2e2d19",
+    "sha256": "889882df5bc270320621a6287c4f297272321d383b766e7de213efccd993ecb0"
+  },
+  {
+    "name": "media_export.tgz",
+    "target": "gui/src/media_export",
+    "url": "https://codeload.github.com/ros/media_export/tar.gz/82ecaba1d72a4ede66121d38687e1cb1337c0c77",
+    "sha256": "020363a15bc2351f0149dd38946db09b4f30f8f992e201905617f355b03aee2d"
+  },
+  {
+    "name": "navigation_msgs.tgz",
+    "target": "gui/src/navigation_msgs",
+    "url": "https://codeload.github.com/ros-planning/navigation_msgs/tar.gz/18fc8567a6ff86ca3b48370c610b2300c3f561f2",
+    "sha256": "d73cf06dae773dd115fc8e82b7cea2857863f5df854b0850eb4fc40541fa6e33"
+  },
+  {
+    "name": "python_qt_binding.tgz",
+    "target": "gui/src/python_qt_binding",
+    "url": "https://codeload.github.com/ros-visualization/python_qt_binding/tar.gz/2daadd0830740770690c3d07767bb3e75967ffc5",
+    "sha256": "f106b7e8f8bab736454fda138b314df8461f4718e6c74be1dbd8618bcc62f5f4"
+  },
+  {
+    "name": "resource_retriever.tgz",
+    "target": "gui/src/resource_retriever",
+    "url": "https://codeload.github.com/ros/resource_retriever/tar.gz/3058eabe0c0e15cc538caec0c4a92608b9058c2b",
+    "sha256": "bafe45f2f05bfed06c075cef2c8dd842c678d7cf4305465d68397da762eb40e6"
+  },
+  {
+    "name": "robot_state_publisher.tgz",
+    "target": "gui/src/robot_state_publisher",
+    "url": "https://codeload.github.com/ros/robot_state_publisher/tar.gz/85ed2140a0966f492a038d47f222f593047760c3",
+    "sha256": "3289fa0ffc0f0a915de96b0b8c819caca7c9779433f4beafaa7e10ab1112c19b"
+  },
+  {
+    "name": "rosconsole_bridge.tgz",
+    "target": "gui/src/rosconsole_bridge",
+    "url": "https://codeload.github.com/ros/rosconsole_bridge/tar.gz/ba01216e44b3f70cb1166b5b2d292ba594718205",
+    "sha256": "c7e1bb16b2d5759e243531e09a961f35c610c82052d9d11492ea7e9380a2180d"
+  },
+  {
+    "name": "rviz.tgz",
+    "target": "gui/src/rviz",
+    "url": "https://codeload.github.com/ros-visualization/rviz/tar.gz/c4964de840d97b1377456a2054662551816b0a54",
+    "sha256": "286eb907577d2f3c742f6a04682e8142240ce7a8086b737a807a115ee02f451a"
+  },
+  {
+    "name": "urdf.tgz",
+    "target": "gui/src/urdf",
+    "url": "https://codeload.github.com/ros/urdf/tar.gz/b3fa398ae267b577b33f5d8bd04694fd3a068d98",
+    "sha256": "860a6a03c0d821cdfda3407756fbc25151df2cec92c337dbc44eb09a4fa20145"
+  },
+  {
+    "name": "vision_opencv.tgz",
+    "target": "gui/src/vision_opencv",
+    "url": "https://codeload.github.com/ros-perception/vision_opencv/tar.gz/08b012c038e575d7fe1d538f11235a994159dc93",
+    "sha256": "146ea0cdc31a923aefad7e911fcf1e39ec324da1afd2bcb7b3d0a881a607e9b7"
+  },
+  {
+    "name": "xacro.tgz",
+    "target": "gui/src/xacro",
+    "url": "https://codeload.github.com/ros/xacro/tar.gz/d3265d04a991b4ad8b645022f06326b6fa7b9df3",
+    "sha256": "6215f1281347f4cfef660b31cba34fc38d9defd40705fd6cdb92109d2dced73b"
+  },
+  {
+    "name": "message_generation.tgz",
+    "target": "src/message_generation",
+    "url": "https://codeload.github.com/ros/message_generation/tar.gz/6dd393ba9c6a398784da4039c162fc9186f19796",
+    "sha256": "9534434caaaf79585321a44cabf7ce205e9afd9accf47701e63f23b2b32f8f6f"
+  },
+  {
+    "name": "message_runtime.tgz",
+    "target": "src/message_runtime",
+    "url": "https://codeload.github.com/ros/message_runtime/tar.gz/ebd0e5fc1b66f69c8301dfef55b31ceed83c1e15",
+    "sha256": "ccac43fe2eb1b21eff8abae37a49a5a954ad455ee7cbaf64cfe04a368a07c69e"
+  },
+  {
+    "name": "metapackages.tgz",
+    "target": "src/metapackages",
+    "url": "https://codeload.github.com/ros/metapackages/tar.gz/482da3e297f47a2e06f54d54c16de7e3cb7ec0f4",
+    "sha256": "0d9f594122b8742db942b07971a2243ab9040fe86a588c0f3c0a67a004031125"
+  },
+  {
+    "name": "control_msgs.tgz",
+    "target": "moveit/src/control_msgs",
+    "url": "https://codeload.github.com/ros-controls/control_msgs/tar.gz/c7b118501c24278467153822dd70e8c53baad3d5",
+    "sha256": "b99100aaa58d6f79d06d2d7a5d50d28dbf85d79fea2ce8f683764b2bd3974d83"
+  },
+  {
+    "name": "control_toolbox.tgz",
+    "target": "moveit/src/control_toolbox",
+    "url": "https://codeload.github.com/ros-controls/control_toolbox/tar.gz/14b2a6120de57b038a05562839ee1ba4dabee2aa",
+    "sha256": "303f311dfce5c3473605011a10cf1300141cf9dfd1ee5605bd97e78e940f6456"
+  },
+  {
+    "name": "eigen_stl_containers.tgz",
+    "target": "moveit/src/eigen_stl_containers",
+    "url": "https://codeload.github.com/ros/eigen_stl_containers/tar.gz/f46c1e1f6955e826ac74b93e26a5bc1f216accf5",
+    "sha256": "819f6ce9fcb86f309a6b9dca95293f99ceb7aeb224046e14614acd052ad6bad9"
+  },
+  {
+    "name": "eigenpy.tgz",
+    "target": "moveit/eigenpy",
+    "url": "https://codeload.github.com/stack-of-tasks/eigenpy-ros-release/tar.gz/d74ab7f97805744f540e0c8c2c8ff7a1f4301aef",
+    "sha256": "6fabab48b3775fee646763b0a9e4c075b8166e529506b95799abf1a25afa4559"
+  },
+  {
+    "name": "franka_ros.tgz",
+    "target": "moveit/src/franka_ros",
+    "url": "https://codeload.github.com/frankaemika/franka_ros/tar.gz/30e598aa6fb703cc80a203481e6427f397337b4c",
+    "sha256": "5dfd9daeeb98421189f3f19456a9b47b70a2801b5fc0b3f4120897e86861c21b"
+  },
+  {
+    "name": "geometric_shapes.tgz",
+    "target": "moveit/src/geometric_shapes",
+    "url": "https://codeload.github.com/ros-planning/geometric_shapes/tar.gz/4156e40c3d6aba13d71d149ce7522b3a75bc158b",
+    "sha256": "25ce545540bc43dfc21e2d9d4493bf63b7d56cabbeef97ef542a9514794cc05b"
+  },
+  {
+    "name": "graph_msgs.tgz",
+    "target": "moveit/src/graph_msgs",
+    "url": "https://codeload.github.com/PickNikRobotics/graph_msgs/tar.gz/8a1fdc4ea157afdf9b0902b54ee6cee5c1b501f8",
+    "sha256": "8e989d6be7e1f30747d39766eb37d3c4da8f626a430c205502bf5be63e0869d7"
+  },
+  {
+    "name": "joint_state_publisher.tgz",
+    "target": "moveit/src/joint_state_publisher",
+    "url": "https://codeload.github.com/ros/joint_state_publisher/tar.gz/ccb4446b9092e7f6d7956d7058d17745df7f8475",
+    "sha256": "c5c4d7d486f3ef606ea9aeef02c16e59e3384abda741dfc1edee0ef5ef2d8620"
+  },
+  {
+    "name": "joystick_drivers.tgz",
+    "target": "moveit/src/joystick_drivers",
+    "url": "https://codeload.github.com/ros-drivers/joystick_drivers/tar.gz/dc64b4388209132cc68d99958a897a6a5c4d2310",
+    "sha256": "f0dfe3890f8a32f89bec5cb691e62be7e2563a8e26f84d358792cc50da7dd56b"
+  },
+  {
+    "name": "moveit.tgz",
+    "target": "moveit/src/moveit",
+    "url": "https://codeload.github.com/moveit/moveit1/tar.gz/a1b1bfb88326a8520b895b794e05f06e9fa545fc",
+    "sha256": "ad4e4589fdefa9a76c176eceb9d94b66350daa29ba9d924d835db2f2a1effe76"
+  },
+  {
+    "name": "moveit_msgs.tgz",
+    "target": "moveit/src/moveit_msgs",
+    "url": "https://codeload.github.com/ros-planning/moveit_msgs/tar.gz/cfb7ae84119ff0bb9f88e9c8185ab96c05729d88",
+    "sha256": "5dbb0a20127629d0311aa58855dd41b4855fcd4a54ca62b6827ac4c0e4a94724"
+  },
+  {
+    "name": "moveit_resources.tgz",
+    "target": "moveit/src/moveit_resources",
+    "url": "https://codeload.github.com/ros-planning/moveit_resources/tar.gz/69f582c51821cc51a02faf7e26e11a7818c8a6dc",
+    "sha256": "ba51994c2a8af876f7ad3adb2cbf320554851fdc7b9c02f482e5c25cd6580f0a"
+  },
+  {
+    "name": "object_recognition_msgs.tgz",
+    "target": "moveit/src/object_recognition_msgs",
+    "url": "https://codeload.github.com/wg-perception/object_recognition_msgs/tar.gz/c6f22411f9929c37ec96d9e2fee308a8cdbbe90b",
+    "sha256": "c8be224c7da1240fbbb82c5bf39b6ecec09898276052abcd3d89762ed2459494"
+  },
+  {
+    "name": "octomap_msgs.tgz",
+    "target": "moveit/src/octomap_msgs",
+    "url": "https://codeload.github.com/OctoMap/octomap_msgs/tar.gz/0c002a30463f02c7edb4b1e5bdeb98b5a625e309",
+    "sha256": "c8d8001ec9b4a7c9ce672ebeea7d12130ec7bae3a896a99eda0fe53f468a3b2c"
+  },
+  {
+    "name": "panda_moveit_config.tgz",
+    "target": "moveit/src/panda_moveit_config",
+    "url": "https://codeload.github.com/ros-planning/panda_moveit_config/tar.gz/e899b31dcaee63d8f72b012f15175828e5bf0249",
+    "sha256": "7a3eec252f3321ff50472d0f3fd00630835fad237c117d08c05b075d53b574f1"
+  },
+  {
+    "name": "pybind11_catkin.tgz",
+    "target": "moveit/bootstrap/src/pybind11_catkin",
+    "url": "https://codeload.github.com/wxmerkt/pybind11_catkin/tar.gz/5004377a5ee02fdcf5e97ea5e69e995f9be478c1",
+    "sha256": "53d8a709f4df301cee5c0c3bc5e4c919c73cb95193893b64ced4e1b7fb409a8e"
+  },
+  {
+    "name": "random_numbers.tgz",
+    "target": "moveit/src/random_numbers",
+    "url": "https://codeload.github.com/ros-planning/random_numbers/tar.gz/df40980664d7fc0d1827a300d8e8e474936cafe8",
+    "sha256": "8b5878b5ba19092fc354eaf39b494c401d50d2f5f72f3ff93594f7d68c9a13c6"
+  },
+  {
+    "name": "realtime_tools.tgz",
+    "target": "moveit/src/realtime_tools",
+    "url": "https://codeload.github.com/ros-controls/realtime_tools/tar.gz/a92157f54d0762e734afc230d5124a3923b67a95",
+    "sha256": "b170dfaf23a34a96e10711765c9e53177724f77c75d45a5bffc2b7ced947aa74"
+  },
+  {
+    "name": "ros_control.tgz",
+    "target": "moveit/src/ros_control",
+    "url": "https://codeload.github.com/ros-controls/ros_control/tar.gz/6b9fd8b3605e047ae1b925857c92998074c803c4",
+    "sha256": "ec89a92eb5576cdec563929cbb6de798a80cdd06d255f469fe66f348973dcb2b"
+  },
+  {
+    "name": "rosparam_shortcuts.tgz",
+    "target": "moveit/src/rosparam_shortcuts",
+    "url": "https://codeload.github.com/PickNikRobotics/rosparam_shortcuts/tar.gz/c24e458d6b5681b7dfe14ffc12fdb84a71810601",
+    "sha256": "ffc9c423f79461c905300903cd11e8d6c45b192009b2e8b2f849a5f1e3cedc95"
+  },
+  {
+    "name": "ruckig.tgz",
+    "target": "moveit/ruckig",
+    "url": "https://codeload.github.com/pantor/ruckig/tar.gz/7de6b1035e1cad509251b31b3287d10fbcda6baf",
+    "sha256": "b92d91a6b4fb5955dbd4f8849a2a794b1f114f91c94b31a54fd05a0b033866bc"
+  },
+  {
+    "name": "srdfdom.tgz",
+    "target": "moveit/src/srdfdom",
+    "url": "https://codeload.github.com/ros-planning/srdfdom/tar.gz/984eaeaed613e0d6572c85158ec09dfa7270b8d3",
+    "sha256": "c028ecabda403019d6a29520a20064d8f052c5cc195ab47ac6cd4e9415c04cfc"
+  },
+  {
+    "name": "teleop_tools.tgz",
+    "target": "moveit/src/teleop_tools",
+    "url": "https://codeload.github.com/ros-teleop/teleop_tools/tar.gz/e6f08e889352b223edde0c4213fb55db0aaffa9d",
+    "sha256": "d0fa73136acd1b9dfe19d9de6227863393069114e595f074e9368892502db9bb"
+  },
+  {
+    "name": "urdfdom_py.tgz",
+    "target": "moveit/src/urdfdom_py",
+    "url": "https://codeload.github.com/ros/urdf_parser_py/tar.gz/3bcb9051e3bc6ebb8bff0bf8dd2c2281522b05d9",
+    "sha256": "ed930882a6b4468ba8a4826b8c06b70a891c17dbbf69854b23e5c559a149d74b"
+  },
+  {
+    "name": "warehouse_ros.tgz",
+    "target": "moveit/src/warehouse_ros",
+    "url": "https://codeload.github.com/ros-planning/warehouse_ros/tar.gz/175a0a47718ae1636b5789f56f7030385cc6f17a",
+    "sha256": "2fd0791b47280b096f05e55431804483a03c0d89a88445abf37ffafcfe77028c"
+  },
+  {
+    "name": "nodelet_core.tgz",
+    "target": "src/nodelet_core",
+    "url": "https://codeload.github.com/ros/nodelet_core/tar.gz/ed2a4e13298e45fc6b8b60fbd3d06c4e65f6d434",
+    "sha256": "96d5951f2f3c1ab5a7d124cb230fabd8099c42199a9277791b5e0a48cc61678a"
+  },
+  {
+    "name": "plotjuggler.tgz",
+    "target": "plot/src/plotjuggler",
+    "url": "https://codeload.github.com/facontidavide/PlotJuggler/tar.gz/d16637fa9d47208c30e448d64c7a15ee2f85d83f",
+    "sha256": "c80dfd54a9c0181cfe8149d6f24e5fbc27a841493f05002abef2eea593209b04"
+  },
+  {
+    "name": "plotjuggler_msgs.tgz",
+    "target": "plot/src/plotjuggler_msgs",
+    "url": "https://codeload.github.com/facontidavide/plotjuggler_msgs/tar.gz/360798cdc523bd8e02d44b7d6115cedd47c1ecce",
+    "sha256": "033bb93a9e58ce3aa70dfca14176c8ce9b69b2128c585cff9c3c91ba084acfee"
+  },
+  {
+    "name": "plotjuggler_ros.tgz",
+    "target": "plot/src/plotjuggler_ros",
+    "url": "https://codeload.github.com/PlotJuggler/plotjuggler-ros-plugins/tar.gz/d003bb28fa05376b6110c4999dbb3479f5a4a4c1",
+    "sha256": "1923247ba96d7b7a5bff109c8699f99ca8497dc4e123bae90241682cd3df7346"
+  },
+  {
+    "name": "ros_type_introspection.tgz",
+    "target": "plot/src/ros_type_introspection",
+    "url": "https://codeload.github.com/facontidavide/ros_type_introspection/tar.gz/f1f7ef5f8e3f1fe71fb3aa8682b59dc0c3920324",
+    "sha256": "df6979d519f5aa756ca08770d4f1067eb6b16e0d657ebc94fc0456719f458dc8"
+  },
+  {
+    "name": "pluginlib.tgz",
+    "target": "src/pluginlib",
+    "url": "https://codeload.github.com/ros/pluginlib/tar.gz/8d4bf7e4fab132d6b7d894d446631a9161f2afec",
+    "sha256": "be70b2cb50a8852c732e90609ad302c31795d8963a3bd17450436343ccda4827"
+  },
+  {
+    "name": "rqt_action.tgz",
+    "target": "plugins/src/rqt_action",
+    "url": "https://codeload.github.com/ros-visualization/rqt_action/tar.gz/0832bd7c6fa45afae0289bc514413f820be4afde",
+    "sha256": "82f1a10cd4ff525b5faf5aee960e7f2d1a853e16645ecbaf3b8b35a26e243820"
+  },
+  {
+    "name": "rqt_bag.tgz",
+    "target": "plugins/src/rqt_bag",
+    "url": "https://codeload.github.com/ros-visualization/rqt_bag/tar.gz/7c2983a9e4ae9eb1d3fa9bdfa030dc83e18da749",
+    "sha256": "0332926536029634ae827198b1b7a00479cfcdfce2e8267ca6dd72360cbea4f2"
+  },
+  {
+    "name": "rqt_common_plugins.tgz",
+    "target": "plugins/src/rqt_common_plugins",
+    "url": "https://codeload.github.com/ros-visualization/rqt_common_plugins/tar.gz/73b0ebc69a6a36fbbce68d56c05dcf961a50ea59",
+    "sha256": "34814bf135a34c1f59cacb3d70c501177647a574fa3c578c4af204649334b5d0"
+  },
+  {
+    "name": "rqt_console.tgz",
+    "target": "plugins/src/rqt_console",
+    "url": "https://codeload.github.com/ros-visualization/rqt_console/tar.gz/857c56922261f4f5474b198234c51c0a93cf6761",
+    "sha256": "e9461c0d4930415ec30d9d786fb0dac8d1b53b522cf9c63c1dcfb4df8d6eecb1"
+  },
+  {
+    "name": "rqt_dep.tgz",
+    "target": "plugins/src/rqt_dep",
+    "url": "https://codeload.github.com/ros-visualization/rqt_dep/tar.gz/b095ffa3777764ff6d15456e874ad69ee6472e6c",
+    "sha256": "8a8dd5a782a27894afeb4fb36f9216f9d936200457b8687b3e0ac19250787d49"
+  },
+  {
+    "name": "rqt_image_view.tgz",
+    "target": "plugins/src/rqt_image_view",
+    "url": "https://codeload.github.com/ros-visualization/rqt_image_view/tar.gz/ee9e0f08cbefa536b00d87a3fc9a9abc7a94a531",
+    "sha256": "14ad9d4b9419226aea2882736848ff7e26963cfa52b12154af0e970c4b042e88"
+  },
+  {
+    "name": "rqt_launch.tgz",
+    "target": "plugins/src/rqt_launch",
+    "url": "https://codeload.github.com/ros-visualization/rqt_launch/tar.gz/f95c99093aabe3f94ecfc720806f2032f0258785",
+    "sha256": "7a05e813367fc58b0f9a6e74e432459302fdefa6e10224756bf653d13581e79f"
+  },
+  {
+    "name": "rqt_logger_level.tgz",
+    "target": "plugins/src/rqt_logger_level",
+    "url": "https://codeload.github.com/ros-visualization/rqt_logger_level/tar.gz/8f3f54137f3cddf552d797adf64f9a5ac9dfc079",
+    "sha256": "cc79ea56a4b54c151b20a41c33960887031f03503af4ef0315d8b1c15d620c64"
+  },
+  {
+    "name": "rqt_moveit.tgz",
+    "target": "plugins/src/rqt_moveit",
+    "url": "https://codeload.github.com/ros-visualization/rqt_moveit/tar.gz/001811e03927d6c51dd363c733a0d25c9a608127",
+    "sha256": "9fa87aee6b670ac5046a212adbb669b6603e4d34b605943ed9070c858975e3d6"
+  },
+  {
+    "name": "rqt_msg.tgz",
+    "target": "plugins/src/rqt_msg",
+    "url": "https://codeload.github.com/ros-visualization/rqt_msg/tar.gz/8e0aed6381b6084bdaac221e478e2439767f4f8d",
+    "sha256": "49fe1966e583d3822d2d66afd2d929a3435be7af6d324cbd37c3e427d98c32e7"
+  },
+  {
+    "name": "rqt_nav_view.tgz",
+    "target": "plugins/src/rqt_nav_view",
+    "url": "https://codeload.github.com/ros-visualization/rqt_nav_view/tar.gz/7cda2e850ebfe9772fbb66b1524ab2e5d2443bc6",
+    "sha256": "82a5d2033b41d431cf078f63ac60f057a00ea2670ace7dba1aa40f643cd3ec51"
+  },
+  {
+    "name": "rqt_plot.tgz",
+    "target": "plugins/src/rqt_plot",
+    "url": "https://codeload.github.com/ros-visualization/rqt_plot/tar.gz/da86985a4e60fa0987371b43b59a69ebb0bb6670",
+    "sha256": "6e8e66e5f7aaed30dfd43ba5ca5c5554cbdac9074af8c53e42b85811bd9d9219"
+  },
+  {
+    "name": "rqt_pose_view.tgz",
+    "target": "plugins/src/rqt_pose_view",
+    "url": "https://codeload.github.com/ros-visualization/rqt_pose_view/tar.gz/3259af8635df3b2d603267cb5f00f7137ee2f5d7",
+    "sha256": "06019060f7f3a9554afe73b673cefeeeda297e0ac00550804ec2895dffcf0f37"
+  },
+  {
+    "name": "rqt_publisher.tgz",
+    "target": "plugins/src/rqt_publisher",
+    "url": "https://codeload.github.com/ros-visualization/rqt_publisher/tar.gz/dbeedea0f1f7e3287b5d85643fc8d47028f4df83",
+    "sha256": "e8656645ad6a81a8d7d68b71e6471a85b0791801d6c830fd3667dee17e20d3e5"
+  },
+  {
+    "name": "rqt_py_console.tgz",
+    "target": "plugins/src/rqt_py_console",
+    "url": "https://codeload.github.com/ros-visualization/rqt_py_console/tar.gz/9f48b5ee299e3d70a8a289c70e5c2aa077811fe1",
+    "sha256": "2ad22dcb34ac47ca6ed334c817f21e43420a47c4aee002dcefe16e17e86dd2f8"
+  },
+  {
+    "name": "rqt_reconfigure.tgz",
+    "target": "plugins/src/rqt_reconfigure",
+    "url": "https://codeload.github.com/ros-visualization/rqt_reconfigure/tar.gz/e0b0f61dfeb1bef85a503787d967a572e02e0933",
+    "sha256": "142b1700ceab196ec459ced4c939cd84b0fdbb16c4441bc0dba721ac950ed29e"
+  },
+  {
+    "name": "rqt_robot_dashboard.tgz",
+    "target": "plugins/src/rqt_robot_dashboard",
+    "url": "https://codeload.github.com/ros-visualization/rqt_robot_dashboard/tar.gz/5c15781848b70a408fd364f430b8211aab379376",
+    "sha256": "da5d380b3da0e8f23669018e7e576924bbfc76c6753a74a4146c4a6bc5973d20"
+  },
+  {
+    "name": "rqt_robot_monitor.tgz",
+    "target": "plugins/src/rqt_robot_monitor",
+    "url": "https://codeload.github.com/ros-visualization/rqt_robot_monitor/tar.gz/e91974223c318185900beda11f8c0fb601f973bf",
+    "sha256": "4424d8d007b2a00db93e2c4e21b3fd9f24434799104cb5e63fdefb18723b90ff"
+  },
+  {
+    "name": "rqt_robot_plugins.tgz",
+    "target": "plugins/src/rqt_robot_plugins",
+    "url": "https://codeload.github.com/ros-visualization/rqt_robot_plugins/tar.gz/aa078795cddead2dc6232acc519364d65696873f",
+    "sha256": "0b24cf38d1aa903dabcbef09291e3d9f9ecd0ca39ceaf2a1998edfde3e530b74"
+  },
+  {
+    "name": "rqt_robot_steering.tgz",
+    "target": "plugins/src/rqt_robot_steering",
+    "url": "https://codeload.github.com/ros-visualization/rqt_robot_steering/tar.gz/322885f396b2d140b9875b69ad5bd66b42cc1837",
+    "sha256": "5efc3efd326b385c35145a52eace5ce67e54c58ec78fb6ce6c63410d09acd96f"
+  },
+  {
+    "name": "rqt_runtime_monitor.tgz",
+    "target": "plugins/src/rqt_runtime_monitor",
+    "url": "https://codeload.github.com/ros-visualization/rqt_runtime_monitor/tar.gz/a3183c159d3a6bd61958a205f4731b0bc34169d0",
+    "sha256": "5bad9d10b147f9fb0c269cc6ae19c349419b549645df0638d575cca299da811f"
+  },
+  {
+    "name": "rqt_rviz.tgz",
+    "target": "plugins/src/rqt_rviz",
+    "url": "https://codeload.github.com/ros-visualization/rqt_rviz/tar.gz/e3cacb5e792f7fb938032efc444d7eeae8c0868c",
+    "sha256": "0f7e3ce6a3917a595a8b197c677b6878bbc7229f039bcad3e6fe7920cbc60a76"
+  },
+  {
+    "name": "rqt_service_caller.tgz",
+    "target": "plugins/src/rqt_service_caller",
+    "url": "https://codeload.github.com/ros-visualization/rqt_service_caller/tar.gz/fdbae3309acdd94efa71af860d2636b6175b1fe3",
+    "sha256": "bbbb31fbe099ca446b0c8885fa208bc94d0dacca8e3475aba8635c156bba2203"
+  },
+  {
+    "name": "rqt_shell.tgz",
+    "target": "plugins/src/rqt_shell",
+    "url": "https://codeload.github.com/ros-visualization/rqt_shell/tar.gz/93d5913b2a9fb10665c8f8a9eed626a9a55a6366",
+    "sha256": "0bc1ea2da1ce7913b215c442ec96daca7de61ed79c95fb28cc9da09342421c3e"
+  },
+  {
+    "name": "rqt_srv.tgz",
+    "target": "plugins/src/rqt_srv",
+    "url": "https://codeload.github.com/ros-visualization/rqt_srv/tar.gz/1bfd76b033d9fab9a9c60c7fc0a18c19010c46b8",
+    "sha256": "a047f8812337ca2cbfc66c2049c0711f4e4eb16726cd0090d6ba69101f0fd869"
+  },
+  {
+    "name": "rqt_tf_tree.tgz",
+    "target": "plugins/src/rqt_tf_tree",
+    "url": "https://codeload.github.com/ros-visualization/rqt_tf_tree/tar.gz/5cd6e23fc136508cdfbcaa2cd523806ab83c67a8",
+    "sha256": "525d920c3361bf32c2dab0cb534c7ae889bbb32bb607f1f8ab6aa074644dafde"
+  },
+  {
+    "name": "rqt_top.tgz",
+    "target": "plugins/src/rqt_top",
+    "url": "https://codeload.github.com/ros-visualization/rqt_top/tar.gz/1cc0b3dc3d5a43c622341e3deb3336fe0afda529",
+    "sha256": "e5bc21aea0a46a13ad8ddc319ad043b91c3623790a93c52a29bde6035329f988"
+  },
+  {
+    "name": "rqt_topic.tgz",
+    "target": "plugins/src/rqt_topic",
+    "url": "https://codeload.github.com/ros-visualization/rqt_topic/tar.gz/27feb7b57bb760127c1ef4d331909e5774b53a03",
+    "sha256": "e0503ff4ea59132dd9275eb673681a5d6e31937040c8466c42645e4c6f04ff17"
+  },
+  {
+    "name": "rqt_web.tgz",
+    "target": "plugins/src/rqt_web",
+    "url": "https://codeload.github.com/ros-visualization/rqt_web/tar.gz/7b3442e70e7256cb1beaaae192ad6e7f3fdacd31",
+    "sha256": "7593676f20498cf440ffb541f8c458cba196926eeec76f0f13ec002762ecb4e4"
+  },
+  {
+    "name": "ros.tgz",
+    "target": "src/ros",
+    "url": "https://codeload.github.com/ros/ros/tar.gz/f143ced5be791fd844e697fd5bf6b8d0a1f633e0",
+    "sha256": "50659a2f6cca144500db4ef5e938d855aab1a024714eaa7e14ae7e1bb16b7aa3"
+  },
+  {
+    "name": "ros_comm.tgz",
+    "target": "src/ros_comm",
+    "url": "https://codeload.github.com/ros/ros_comm/tar.gz/25d371664e34ec9d26ee331434de9a38c412c890",
+    "sha256": "82d6e3bbac4df6cb1d1715ccfc8ee21276c3fb935c0131b8329db5b04691b0ca"
+  },
+  {
+    "name": "ros_comm_msgs.tgz",
+    "target": "src/ros_comm_msgs",
+    "url": "https://codeload.github.com/ros/ros_comm_msgs/tar.gz/2475ee81a55297a8e8007fea4d5bffaad36a2401",
+    "sha256": "8cbf894815978cc00c684abbd4148a709e02ff033048f862fd4e6358957c4f01"
+  },
+  {
+    "name": "ros_environment.tgz",
+    "target": "src/ros_environment",
+    "url": "https://codeload.github.com/ros/ros_environment/tar.gz/090da7f2ba21fc17f44bba782fb39f3e6da93308",
+    "sha256": "8a6f43a300084bafad44d4539f8455a2a699370833cc1f9ec24cd180991e6d25"
+  },
+  {
+    "name": "ros_tutorials.tgz",
+    "target": "src/ros_tutorials",
+    "url": "https://codeload.github.com/ros/ros_tutorials/tar.gz/dbf2dc3c89f26a5cad3b7f26f4838bb1fd618bba",
+    "sha256": "15132f1b8262d128f70a4e25627fe2ba5833a0a3eea314dd1739438aa5eb77fe"
+  },
+  {
+    "name": "rosbag_migration_rule.tgz",
+    "target": "src/rosbag_migration_rule",
+    "url": "https://codeload.github.com/ros/rosbag_migration_rule/tar.gz/c5c63f7b646be4c7c25218d5abe0c897a29c2e14",
+    "sha256": "27b281c2a1b6ae28d902f078cf051b7c4b709db31e433ea48ef347904f77782d"
+  },
+  {
+    "name": "rosconsole.tgz",
+    "target": "src/rosconsole",
+    "url": "https://codeload.github.com/ros/rosconsole/tar.gz/44ad0b1f0eccc7f5abd14144e4fe5f74f85592d6",
+    "sha256": "128e68671e24b2c734e4f4121f9c18bf0adcfb1ae532c99cb7a366c005e702bf"
+  },
+  {
+    "name": "rosconsole_bridge.tgz",
+    "target": "src/rosconsole_bridge",
+    "url": "https://codeload.github.com/ros/rosconsole_bridge/tar.gz/ba01216e44b3f70cb1166b5b2d292ba594718205",
+    "sha256": "c7e1bb16b2d5759e243531e09a961f35c610c82052d9d11492ea7e9380a2180d"
+  },
+  {
+    "name": "roscpp_core.tgz",
+    "target": "src/roscpp_core",
+    "url": "https://codeload.github.com/ros/roscpp_core/tar.gz/2951f0579a94955f5529d7f24bb1c8c7f0256451",
+    "sha256": "edb193047943dc7876945542b93b723ef51c2239dae3d281bfff133cfa22e3da"
+  },
+  {
+    "name": "roslint.tgz",
+    "target": "src/roslint",
+    "url": "https://codeload.github.com/ros/roslint/tar.gz/d6bb658e53cac6a911c9fef149d759553133dc8f",
+    "sha256": "90634e646311b7eaafa309bb2fe3dd28cb1d31392f748e22f5982f1efa5168cd"
+  },
+  {
+    "name": "roslisp.tgz",
+    "target": "src/roslisp",
+    "url": "https://codeload.github.com/ros/roslisp/tar.gz/bf35424b9be97417236237145b7c5c2b33783b5e",
+    "sha256": "e0ba3d78118ce75c15c2b9793affc316549e54e4f99ccec6e1eaee7ec5f54067"
+  },
+  {
+    "name": "rospack.tgz",
+    "target": "src/rospack",
+    "url": "https://codeload.github.com/ros/rospack/tar.gz/63bf5288618e6a44e2f12fbd43ea6fd4e6b5e984",
+    "sha256": "1e4485993aad77d938395c6214b81f371b45ff46334328e6f0e3e7f5ef37aa8d"
+  },
+  {
+    "name": "std_msgs.tgz",
+    "target": "src/std_msgs",
+    "url": "https://codeload.github.com/ros/std_msgs/tar.gz/2d12e5b826da883d4c8a09f681ad27f960c86ca1",
+    "sha256": "9819db13c5bb65d35c4d86a80b932b55c0c569d2c07dd0c6440808ff77caa35b"
+  },
+  {
+    "name": "moveit_visual_tools.tgz",
+    "target": "tutorials/src/moveit_visual_tools",
+    "url": "https://codeload.github.com/ros-planning/moveit_visual_tools/tar.gz/7e96c320de694b49f5b1443503034411bcbb0235",
+    "sha256": "1ba1491256ecb6c19701ea43653da7c528097dade0c5297768afad5f6be5b116"
+  },
+  {
+    "name": "pcl_msgs.tgz",
+    "target": "tutorials/src/pcl_msgs",
+    "url": "https://codeload.github.com/ros-perception/pcl_msgs/tar.gz/ddcc8e14729f0b3b2dca21c4be463fe65fa72c65",
+    "sha256": "0fdbb15124506a40862a00a692b536d1ed9b986e446f45c8362052e67a89e721"
+  },
+  {
+    "name": "perception_pcl.tgz",
+    "target": "tutorials/src/perception_pcl",
+    "url": "https://codeload.github.com/ros-perception/perception_pcl/tar.gz/7230ef005267fccb1305e4c8235e3d5a206abc33",
+    "sha256": "01a22adb2eaec3835b126560c1b5a2ae4f3c828f1f9603c41412aba0a0baef2c"
+  },
+  {
+    "name": "rviz_visual_tools.tgz",
+    "target": "tutorials/src/rviz_visual_tools",
+    "url": "https://codeload.github.com/PickNikRobotics/rviz_visual_tools/tar.gz/1d7d524b21767e488b5716b88651bcd90edb6024",
+    "sha256": "df85e638ae5856d1bb572abc78ba3947af1d532c0abf6e415f85ac5ae56b2688"
+  },
+  {
+    "name": "tutorials.tgz",
+    "target": "tutorials/src/moveit_tutorials",
+    "url": "https://codeload.github.com/moveit/moveit_tutorials/tar.gz/19130b1487b3794f4a93848c9cdc0cac5e8c4c6d",
+    "sha256": "5a12dbda494e6561fe42d53c1b8e1f51903b5d205f8f27eca778d3584b867013"
+  },
+  {
+    "name": "arrow.whl",
+    "target": "extras/arrow",
+    "url": "https://files.pythonhosted.org/packages/b0/54/eb7fcfc0e1ec6a8404cadd11ac957b3ee4fd0774225cafe3ffe6287861cb/pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+    "sha256": "48be160782c0556156d91adbdd5a4a7e719f8d407cb46ae3bb4eaee09b3111bd"
+  },
+  {
+    "name": "pybind11.zip",
+    "target": "moveit/pybind11.zip",
+    "url": "https://codeload.github.com/pybind/pybind11/zip/refs/tags/v2.10.3",
+    "sha256": "201966a61dc826f1b1879a24a3317a1ec9214a918c8eb035be2f30c3e9cfbdcb"
+  }
+]

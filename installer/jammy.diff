@@ -1,0 +1,135 @@
+--- a/control/src/boost_sml/CMakeLists.txt
++++ b/control/src/boost_sml/CMakeLists.txt
+@@ -5 +5 @@
+-set(CMAKE_CXX_STANDARD 14)
++set(CMAKE_CXX_STANDARD 17)
+--- a/extras/src/rqt/rqt_gui/src/rqt_gui/main.py
++++ b/extras/src/rqt/rqt_gui/src/rqt_gui/main.py
+@@ -46 +46 @@
+-    def __init__(self, filename=None, ros_pack=None, settings_filename='rqt_gui'):
++    def __init__(self, filename=None, ros_pack=None, settings_filename='rqt_gui_noetic'):
+--- a/extras/zcm/wscript
++++ b/extras/zcm/wscript
+@@ -316 +316 @@
+-    if not os.path.exists('/usr/include/libelf.h'):
++    if not os.path.exists('@WORKSPACE@/extras/root/usr/include/libelf.h'):
+--- a/gui/src/kdl_parser/kdl_parser/CMakeLists.txt
++++ b/gui/src/kdl_parser/kdl_parser/CMakeLists.txt
+@@ -5 +5 @@
+-set(CMAKE_CXX_STANDARD 14)
++set(CMAKE_CXX_STANDARD 17)
+--- a/gui/src/rviz/CMakeLists.txt
++++ b/gui/src/rviz/CMakeLists.txt
+@@ -54,0 +55,2 @@
++  unset(OGRE_LIBRARIES CACHE)
++  unset(OGRE_LIBRARIES)
+--- a/moveit/src/joystick_drivers/spacenav_node/CMakeLists.txt
++++ b/moveit/src/joystick_drivers/spacenav_node/CMakeLists.txt
+@@ -4 +4 @@
+-set(CMAKE_CXX_STANDARD 11)
++set(CMAKE_CXX_STANDARD 17)
+--- a/moveit/bootstrap/src/pybind11_catkin/CMakeLists.txt
++++ b/moveit/bootstrap/src/pybind11_catkin/CMakeLists.txt
+@@ -8 +8 @@
+-  URL "https://github.com/pybind/pybind11/archive/v2.10.3.zip"
++  URL "@WORKSPACE@/moveit/pybind11.zip"
+--- a/moveit/src/rosparam_shortcuts/CMakeLists.txt
++++ b/moveit/src/rosparam_shortcuts/CMakeLists.txt
+@@ -5 +5 @@
+-add_compile_options(-std=c++14)
++add_compile_options(-std=c++17)
+--- a/plot/src/plotjuggler/plotjuggler_plugins/DataStreamMQTT/mqtt_dialog.cpp
++++ b/plot/src/plotjuggler/plotjuggler_plugins/DataStreamMQTT/mqtt_dialog.cpp
+@@ -2,0 +3 @@
++#include <QMessageBox>
+@@ -134,2 +135,2 @@
+-  settings.setValue("MosquittoMQTT::username", ui->lineEditPassword->text());
+-  settings.setValue("MosquittoMQTT::password", ui->lineEditUsername->text());
++  settings.setValue("MosquittoMQTT::username", ui->lineEditUsername->text());
++  settings.setValue("MosquittoMQTT::password", ui->lineEditPassword->text());
+@@ -167,0 +169,7 @@
++  if (ui->lineEditTopicFilter->text().isEmpty())
++  {
++    QMessageBox::warning(this, tr("MQTT topic required"), tr("Enter a topic filter before connecting. Use # to subscribe to all topics."));
++    ui->lineEditTopicFilter->setFocus();
++    return;
++  }
++
+--- a/plot/src/plotjuggler/plotjuggler_plugins/DataStreamZMQ/CMakeLists.txt
++++ b/plot/src/plotjuggler/plotjuggler_plugins/DataStreamZMQ/CMakeLists.txt
+@@ -27 +27 @@
+-        target_link_libraries(DataStreamZMQ ${ZeroMQ_LIBRARIES})
++        target_link_libraries(DataStreamZMQ /usr/lib/x86_64-linux-gnu/libzmq.so.5)
+--- a/plot/src/ros_type_introspection/CMakeLists.txt
++++ b/plot/src/ros_type_introspection/CMakeLists.txt
+@@ -13 +13 @@
+-set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++11 ")
++set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++17 ")
+--- a/src/rosconsole/src/rosconsole/impl/rosconsole_log4cxx.cpp
++++ b/src/rosconsole/src/rosconsole/impl/rosconsole_log4cxx.cpp
+@@ -169 +169 @@
+-  logger->addAppender(new ROSConsoleStdioAppender);
++  logger->addAppender(std::make_shared<ROSConsoleStdioAppender>());
+@@ -203 +203 @@
+-  return log4cxx::Logger::getLogger(name);
++  return log4cxx::Logger::getLogger(name).get();
+@@ -219 +219 @@
+-  log4cxx::spi::LoggerRepositoryPtr repo = log4cxx::Logger::getLogger(ROSCONSOLE_ROOT_LOGGER_NAME)->getLoggerRepository();
++  log4cxx::spi::LoggerRepositoryPtr repo = log4cxx::Logger::getLogger(ROSCONSOLE_ROOT_LOGGER_NAME)->getLoggerRepository().lock();
+@@ -355 +355 @@
+-Log4cxxAppender* g_log4cxx_appender = 0;
++std::shared_ptr<Log4cxxAppender> g_log4cxx_appender;
+@@ -359 +359 @@
+-  g_log4cxx_appender = new Log4cxxAppender(appender);
++  g_log4cxx_appender = std::make_shared<Log4cxxAppender>(appender);
+@@ -369 +368,0 @@
+-    delete g_log4cxx_appender;
+@@ -386 +385 @@
+-  log4cxx::Logger::getRootLogger()->getLoggerRepository()->shutdown();
++  if (auto repo = log4cxx::Logger::getRootLogger()->getLoggerRepository().lock()) repo->shutdown();
+--- a/tutorials/src/perception_pcl/pcl_ros/CMakeLists.txt
++++ b/tutorials/src/perception_pcl/pcl_ros/CMakeLists.txt
+@@ -8 +8 @@
+-  add_compile_options(-std=c++14)
++  add_compile_options(-std=c++17)
+@@ -10 +10 @@
+-  set(CMAKE_CXX_STANDARD 14)
++  set(CMAKE_CXX_STANDARD 17)
+@@ -277,0 +278,7 @@
++
++# Wait for the local ROS message headers in a combined catkin workspace.
++foreach(tool pcl_ros_features pcl_ros_surface pcd_to_pointcloud pointcloud_to_pcd bag_to_pcd convert_pcd_to_image convert_pointcloud_to_image)
++  if(TARGET pcl_msgs_generate_messages_cpp)
++    add_dependencies(${tool} pcl_msgs_generate_messages_cpp)
++  endif()
++endforeach()
+--- a/tutorials/src/joy/CMakeLists.txt
++++ b/tutorials/src/joy/CMakeLists.txt
+@@ -4 +4 @@
+-set(CMAKE_CXX_STANDARD 11)
++set(CMAKE_CXX_STANDARD 17)
+--- a/control/src/franka_gripper/CMakeLists.txt
++++ b/control/src/franka_gripper/CMakeLists.txt
+@@ -4 +4 @@
+-set(CMAKE_CXX_STANDARD 14)
++set(CMAKE_CXX_STANDARD 17)
+--- a/control/src/franka_hw/CMakeLists.txt
++++ b/control/src/franka_hw/CMakeLists.txt
+@@ -4 +4 @@
+-set(CMAKE_CXX_STANDARD 14)
++set(CMAKE_CXX_STANDARD 17)
+--- a/control/src/franka_example_controllers/CMakeLists.txt
++++ b/control/src/franka_example_controllers/CMakeLists.txt
+@@ -5 +5 @@
+-set(CMAKE_CXX_STANDARD 14)
++set(CMAKE_CXX_STANDARD 17)
+--- a/control/src/franka_control/CMakeLists.txt
++++ b/control/src/franka_control/CMakeLists.txt
+@@ -4 +4 @@
+-set(CMAKE_CXX_STANDARD 14)
++set(CMAKE_CXX_STANDARD 17)
+--- a/control/src/franka_gazebo/CMakeLists.txt
++++ b/control/src/franka_gazebo/CMakeLists.txt
+@@ -14 +14 @@
+-set(CMAKE_CXX_STANDARD 14)
++set(CMAKE_CXX_STANDARD 17)

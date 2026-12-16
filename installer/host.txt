@@ -1,0 +1,17 @@
+build-essential cmake pkg-config curl ca-certificates git patch unzip
+python3-dev python3-setuptools python3-empy python3-yaml python3-numpy python3-netifaces
+python3-matplotlib python3-opencv python3-pykdl python3-psutil python3-pil python3-lxml
+python3-pyqt5 python3-pyqt5.qtsvg python3-sip-dev python3-pydot python3-requests
+qtbase5-dev qttools5-dev qttools5-dev-tools libqt5opengl5-dev
+libboost-all-dev libeigen3-dev libconsole-bridge-dev liborocos-kdl-dev
+libassimp-dev libbullet-dev libpcl-dev libopencv-dev libyaml-cpp-dev
+libtinyxml-dev libtinyxml2-dev libxml2-dev libcurl4-openssl-dev liblz4-dev
+libignition-math6-dev libglew-dev libglu1-mesa-dev libxaw7-dev libxmu-dev libxi-dev
+libssl-dev zlib1g-dev uuid-dev libprotobuf23 libzmq5 freeglut3
+libavcodec-dev libavformat-dev libswscale-dev libavutil-dev
+libapr1 libaprutil1 libqt5webkit5 libqt5svg5 libqt5x11extras5
+libboost-python-dev libpython3-dev libusb-1.0-0-dev libgtest-dev
+graphviz fonts-dejavu-core xauth x11-utils
+libpyside2-dev libshiboken2-dev shiboken2 sip-dev python3-pyside2.qtwidgets python3-pyside2.qtsvg
+libavdevice58 libassuan0 libnotify4 libuchardet0 libxfont2 libopenal1 python3-scipy python3-cryptography python3-packaging python3-six python3-cffi-backend libgdal-dev libsqlite3-dev libyaml-dev libexpat1-dev libswresample-dev libignition-cmake2-dev x11-xkb-utils xserver-common
+python3-cairo python3-pil.imagetk python3-vcstools

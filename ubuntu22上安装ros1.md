@@ -1,6 +1,52 @@
 # ROS 1 Noetic on Ubuntu 22.04
 
-> 这是已有工作区的配置与操作记录。请先阅读 [README](README.md) 的环境要求。源码树、依赖包、编译目录、原始日志与深度数据由本机生成，未随仓库分发。
+## 一键源码安装
+
+适用于 Ubuntu 22.04 amd64、系统 Python 3.10 和 Bash。使用普通用户，确保 Ubuntu 的 main、universe 软件源可用，准备足够磁盘空间和内存。建议预留 20 GB 以上空间，内存紧张时使用 `--jobs 1`。首次下载需要访问 GitHub、PyPI 和 Ubuntu 软件源。
+
+```bash
+git clone https://github.com/spinor001/ros1-noetic-ubuntu22.git
+cd ros1-noetic-ubuntu22
+./install.sh --install-host-deps
+```
+
+安装目录默认为 `~/ros1_noetic`。**已有手工安装时，改用新的空闲路径**，例如 `./install.sh --prefix "$HOME/noetic-jammy" --install-host-deps`。目录由脚本创建。不要在仓库内安装，也不要对整个脚本使用 sudo。后文使用默认路径，选择自定义目录时请替换命令中的前缀。
+
+- 主机已有开发依赖时，直接执行 `./install.sh` 即可，不需要 sudo。用 `./install.sh --check` 只检查系统和主机包。
+- `--install-host-deps` 允许通过 sudo apt-get 补装缺失的通用开发包。先模拟 APT 事务，如果涉及移除、更新已有包或引入 ros-* 包就退出。APT 索引过期时先自行运行 `sudo apt-get update`。脚本不会卸载、升级或切换 Humble，不写入 /opt/ros 和 ~/.bashrc。
+- Noetic、RViz、gazebo_ros_pkgs、PlotJuggler、rqt、MoveIt、控制器、Franka 及教程从源码编译。Gazebo Classic 11 本体、QtAV、Mosquitto 等从 Jammy 二进制包私有解包，Arrow 与 Parquet 来自 PyArrow wheel。ZCM 从源码构建。系统提供编译器、Qt、OpenCV、PCL 等公共依赖。
+- [源码锁定清单](installer/sources.json)、[私有 deb 校验清单](installer/debs.json)、[工作区布局](installer/layout.json) 和 [兼容补丁](installer/jammy.diff) 共同定义构建输入。下载后先校验 SHA-256。安装器不从现有 Noetic 复制构建产物。
+- 安装结束自动检查包版本、关键动态库、Python 导入、roscore、话题收发和 rosbag 读写。Gazebo 与 RViz 图形仿真需要可用的显示环境，请按后文单独启动。
+
+### 缓存、续装和验证
+
+下列命令各自独立，在仓库根目录执行。
+
+```bash
+# 仅预取，默认缓存为 ~/.cache/noetic-jammy
+./install.sh --download-only
+
+# 仅校验、解包、修补并生成工作区，不编译
+./install.sh --prepare-only --offline --prefix "$HOME/noetic-jammy"
+
+# 继续编译或在中断后重试，可降低并行数
+./install.sh --offline --prefix "$HOME/noetic-jammy" --jobs 2
+
+# 检查已由同版本安装器完成的工作区
+./install.sh --verify-only --prefix "$HOME/noetic-jammy"
+```
+
+`--offline` 要求已具备主机依赖和完整缓存。可以用 `--cache 路径` 指定独立缓存目录。脚本在安装目录下的 `.build-logs` 保存各阶段日志与完成标志，失败后使用同一前缀和同一版仓库重试。相同版本会跳过已成功阶段。若安装器输入发生变化或检测到非本脚本管理的目录，会拒绝覆盖。不要移动已编译工作区，CMake 和 catkin 的安装文件包含绝对路径。
+
+如果 apt-get 提示找不到包，请检查软件源和索引。若某个锁定文件在镜像中不存在，安装器会尝试 Ubuntu 官方归档与快照；校验失败不会继续。若编译出现 cc1plus 被终止，查看内存占用并降低并发。脚本未修改默认 ROS 环境，退出 Noetic 子终端后仍可使用 Humble。
+
+### 安装器验证范围
+
+在已有 Humble 的 Ubuntu 22.04 amd64 上，使用独立目录从源码分层构建，再用 Git 导出的安装器复跑 13 个构建阶段。另从空目录验证下载缓存、SHA-256 校验、解包、补丁及工作区生成。已检查 261 条安装包版本记录和关键插件的动态库依赖，完成 roscore、话题和 rosbag 测试。新构建的 Gazebo 场景用种子 123 的第 3 个姿态完成 RGB-D 物理抓放，水平落点误差约 0.51 mm。测试前后 Humble 的 273 个包清单和原有 .bashrc 校验值一致。
+
+这台主机已具备开发依赖，未在全新 Ubuntu 上实测 sudo 补装步骤。可在仓库中运行 `python3 installer/test_installer.py` 测试校验失败、已有目录保护、APT 计划拦截和断点续装逻辑。
+
+## 环境切换
 
 新开终端执行 `~/ros1_noetic/noetic` 即可进入独立 Bash，执行 `exit` 返回原环境。
 也可以直接执行 `~/ros1_noetic/noetic roscore` 或 `~/ros1_noetic/noetic rosversion -d`。
