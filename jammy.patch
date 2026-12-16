@@ -1,0 +1,60 @@
+--- orig.cpp	2026-12-16 19:54:58.407104936 +0800
++++ src/rosconsole/src/rosconsole/impl/rosconsole_log4cxx.cpp	2026-12-16 19:54:58.408104976 +0800
+@@ -166,7 +166,7 @@
+   }
+ 
+   log4cxx::LoggerPtr logger = log4cxx::Logger::getLogger(ROSCONSOLE_ROOT_LOGGER_NAME);
+-  logger->addAppender(new ROSConsoleStdioAppender);
++  logger->addAppender(std::make_shared<ROSConsoleStdioAppender>());
+ #ifdef _MSC_VER
+   if ( ros_root_cstr != NULL ) {
+ 	  free(ros_root_cstr);
+@@ -200,7 +200,7 @@
+ 
+ void* getHandle(const std::string& name)
+ {
+-  return log4cxx::Logger::getLogger(name);
++  return log4cxx::Logger::getLogger(name).get();
+ }
+ 
+ std::string getName(void* handle)
+@@ -216,7 +216,7 @@
+ 
+ bool get_loggers(std::map<std::string, levels::Level>& loggers)
+ {
+-  log4cxx::spi::LoggerRepositoryPtr repo = log4cxx::Logger::getLogger(ROSCONSOLE_ROOT_LOGGER_NAME)->getLoggerRepository();
++  log4cxx::spi::LoggerRepositoryPtr repo = log4cxx::Logger::getLogger(ROSCONSOLE_ROOT_LOGGER_NAME)->getLoggerRepository().lock();
+ 
+   log4cxx::LoggerList current_loggers = repo->getCurrentLoggers();
+   log4cxx::LoggerList::iterator it = current_loggers.begin();
+@@ -352,11 +352,11 @@
+   ros::console::LogAppender* appender_;
+ };
+ 
+-Log4cxxAppender* g_log4cxx_appender = 0;
++std::shared_ptr<Log4cxxAppender> g_log4cxx_appender;
+ 
+ void register_appender(LogAppender* appender)
+ {
+-  g_log4cxx_appender = new Log4cxxAppender(appender);
++  g_log4cxx_appender = std::make_shared<Log4cxxAppender>(appender);
+   const log4cxx::LoggerPtr& logger = log4cxx::Logger::getLogger(ROSCONSOLE_ROOT_LOGGER_NAME);
+   logger->addAppender(g_log4cxx_appender);
+ }
+@@ -366,7 +366,6 @@
+   {
+     const log4cxx::LoggerPtr& logger = log4cxx::Logger::getLogger(ROSCONSOLE_ROOT_LOGGER_NAME);
+     logger->removeAppender(g_log4cxx_appender);
+-    delete g_log4cxx_appender;
+     g_log4cxx_appender = 0;
+   }
+ }
+@@ -383,7 +382,7 @@
+   //
+   // See https://code.ros.org/trac/ros/ticket/3271
+   //
+-  log4cxx::Logger::getRootLogger()->getLoggerRepository()->shutdown();
++  if (auto repo = log4cxx::Logger::getRootLogger()->getLoggerRepository().lock()) repo->shutdown();
+ }
+ 
+ } // namespace impl

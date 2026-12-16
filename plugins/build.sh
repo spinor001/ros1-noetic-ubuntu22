@@ -1,0 +1,9 @@
+#!/bin/bash
+set -e
+cd ~/ros1_noetic/plugins
+source ../clean.sh
+source ../install/setup.bash
+source ../gui/activate.bash
+source ../plot/activate.bash
+source ../extras/activate.bash
+catkin_make -j8 install -DCMAKE_BUILD_TYPE=Release -DCATKIN_ENABLE_TESTING=OFF -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=$PWD/install -DCMAKE_CXX_STANDARD=17 -DCMAKE_INSTALL_RPATH="$PWD/install/lib;$LD_LIBRARY_PATH"

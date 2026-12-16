@@ -1,0 +1,21 @@
+#!/bin/bash
+set -e
+cd "$HOME/ros1_noetic/tutorials/vision"
+source "$HOME/ros1_noetic/noetic.bash"
+export ROS_IP=127.0.0.1 GAZEBO_IP=127.0.0.1 GAZEBO_MODEL_DATABASE_URI=""
+export ROS_MASTER_URI=http://127.0.0.1:11324 GAZEBO_MASTER_URI=http://127.0.0.1:11354
+case "${1:-start}" in
+ start|headless)
+    python3 - <<'PY'
+import socket
+for port in (11324,11354):
+    with socket.socket() as s:
+        s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        s.bind(('127.0.0.1',port))
+PY
+    gui=true
+    if [[ $1 == headless ]]; then gui=false; fi
+    exec roslaunch -p 11324 "$PWD/pick.launch" gazebo_gui:=$gui ;;
+ run|check|detect|random) exec python3 -u "$PWD/experiment.py" "$@" ;;
+ *) exec "$@" ;;
+esac

@@ -1,0 +1,11 @@
+<launch>
+  <arg name="gazebo_gui" default="true"/>
+  <include file="$(find panda_moveit_config)/launch/demo_gazebo.launch" pass_all_args="true">
+    <arg name="gazebo_gui" value="$(arg gazebo_gui)"/>
+    <arg name="use_rviz" value="false"/>
+    <arg name="world" value="$(dirname)/pick.world"/>
+  </include>
+  <param name="/effort_joint_trajectory_controller/gains/panda_joint3/d" type="double" value="18.0"/>
+  <node pkg="rviz" type="rviz" name="rviz" args="-d $(dirname)/../tutorial.rviz" output="screen"/>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="rgbd_tf" args="0.46 0 1.10 1 0 0 0 world rgbd_optical"/>
+</launch>

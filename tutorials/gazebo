@@ -1,0 +1,20 @@
+#!/bin/bash
+set -e
+cd "$HOME/ros1_noetic/tutorials"
+export GAZEBO_MODEL_DATABASE_URI=""
+case "${1:-start}" in
+ start|headless)
+    python3 - <<'PY'
+import socket
+for port in (11321,11351):
+    with socket.socket() as s:
+        if not s.connect_ex(('127.0.0.1',port)):
+            raise SystemExit(f'端口 {port} 已被占用。若已启动 control/panda，可直接运行教程。')
+PY
+    gui=true
+    if [[ $1 == headless ]]; then gui=false; fi
+    exec ../control/panda roslaunch -p 11321 "$PWD/gazebo.launch" gazebo_gui:=$gui ;;
+ run|check|cpp)
+    exec ../control/panda python3 -u "$PWD/gazebo_demo.py" "$1" ;;
+ *) echo '用法: gazebo [start|headless|run|check|cpp]' >&2; exit 2 ;;
+esac

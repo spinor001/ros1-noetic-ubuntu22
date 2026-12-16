@@ -1,0 +1,34 @@
+--- mqtt.orig	2026-12-16 20:17:57.951623725 +0800
++++ ../plot/src/plotjuggler/plotjuggler_plugins/DataStreamMQTT/mqtt_dialog.cpp	2026-12-16 20:17:57.953623795 +0800
+@@ -1,5 +1,6 @@
+ #include "mqtt_dialog.h"
+ #include <QFileDialog>
++#include <QMessageBox>
+ #include "PlotJuggler/svg_util.h"
+ 
+ void MQTT_Dialog::onConnectionClosed()
+@@ -131,8 +132,8 @@
+   settings.setValue("MosquittoMQTT::host", ui->lineEditHost->text());
+   settings.setValue("MosquittoMQTT::port", ui->lineEditPort->text().toInt());
+   settings.setValue("MosquittoMQTT::filter", ui->lineEditTopicFilter->text());
+-  settings.setValue("MosquittoMQTT::username", ui->lineEditPassword->text());
+-  settings.setValue("MosquittoMQTT::password", ui->lineEditUsername->text());
++  settings.setValue("MosquittoMQTT::username", ui->lineEditUsername->text());
++  settings.setValue("MosquittoMQTT::password", ui->lineEditPassword->text());
+   settings.setValue("MosquittoMQTT::protocol_version",
+                     ui->comboBoxVersion->currentIndex());
+   settings.setValue("MosquittoMQTT::qos", ui->comboBoxQoS->currentIndex());
+@@ -165,6 +166,13 @@
+     return;
+   }
+ 
++  if (ui->lineEditTopicFilter->text().isEmpty())
++  {
++    QMessageBox::warning(this, tr("MQTT topic required"), tr("Enter a topic filter before connecting. Use # to subscribe to all topics."));
++    ui->lineEditTopicFilter->setFocus();
++    return;
++  }
++
+   MosquittoConfig config;
+ 
+   config.host = ui->lineEditHost->text().toStdString();

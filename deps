@@ -1,0 +1,5 @@
+#!/bin/bash
+set -e
+cd ~/ros1_noetic/deb
+apt-get download "$@"
+for f in *.deb; do dpkg-deb -x "$f" ../sysroot; done

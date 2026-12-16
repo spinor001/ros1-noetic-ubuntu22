@@ -1,0 +1,30 @@
+<sdf version="1.6">
+<world name="default">
+  <include><uri>model://sun</uri></include>
+  <include><uri>model://ground_plane</uri></include>
+  <gui><camera name="user_camera"><pose>1.55 -0.78 0.94 0 0.46 2.53</pose></camera></gui>
+  <physics type="ode"><max_step_size>0.001</max_step_size><real_time_update_rate>1000</real_time_update_rate>
+    <ode><solver><type>quick</type><iters>120</iters></solver><constraints><contact_surface_layer>0.00001</contact_surface_layer></constraints></ode>
+  </physics>
+  <model name="pick_table"><static>true</static><pose>0.46 0 0.06 0 0 0</pose>
+    <link name="support">
+      <collision name="top"><geometry><box><size>0.36 0.56 0.12</size></box></geometry></collision>
+      <visual name="top"><geometry><box><size>0.36 0.56 0.12</size></box></geometry><material><ambient>0.14 0.21 0.3 1</ambient><diffuse>0.18 0.3 0.46 1</diffuse></material></visual>
+      <visual name="source"><pose>0 -0.13 0.0601 0 0 0</pose><geometry><box><size>0.09 0.09 0.0001</size></box></geometry><material><ambient>0.25 0.55 0.97 1</ambient></material></visual>
+      <visual name="target"><pose>0 0.13 0.0601 0 0 0</pose><geometry><box><size>0.09 0.09 0.0001</size></box></geometry><material><ambient>0.2 0.9 0.45 1</ambient></material></visual>
+    </link>
+  </model>
+  <model name="pick_box"><pose>0.46 -0.13 0.151 0 0 0</pose>
+    <link name="body">
+      <inertial><mass>0.06</mass><inertia><ixx>0.000026</ixx><iyy>0.000026</iyy><izz>0.000016</izz></inertia></inertial>
+      <collision name="block"><geometry><box><size>0.04 0.04 0.06</size></box></geometry>
+        <surface><friction><torsional><coefficient>0.8</coefficient><use_patch_radius>true</use_patch_radius><patch_radius>0.006</patch_radius></torsional><ode><mu>1.2</mu><mu2>1.2</mu2></ode></friction><contact><ode><kp>1000000</kp><kd>10</kd><max_vel>0.05</max_vel><min_depth>0.00001</min_depth></ode></contact></surface>
+      </collision>
+      <visual name="orange"><geometry><box><size>0.04 0.04 0.06</size></box></geometry><material><ambient>1 0.36 0.04 1</ambient><diffuse>1 0.36 0.04 1</diffuse></material></visual>
+      <sensor type="contact" name="contact"><always_on>true</always_on><update_rate>100</update_rate>
+        <contact><collision>block</collision></contact>
+        <plugin name="pick_contact" filename="libgazebo_ros_bumper.so"><bumperTopicName>/pick_contacts</bumperTopicName><frameName>world</frameName></plugin>
+      </sensor>
+    </link>
+  </model>
+</world></sdf>

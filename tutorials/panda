@@ -1,0 +1,16 @@
+#!/bin/bash
+set -e
+source "$HOME/ros1_noetic/noetic.bash"
+export ROS_MASTER_URI=http://127.0.0.1:11322 ROS_IP=127.0.0.1
+case "$1" in
+  "")
+    python3 -c 'import socket; socket.socket().bind(("127.0.0.1",11322))' || { echo '端口 11322 已占用' >&2; exit 1; }
+    exec roslaunch -p 11322 "$HOME/ros1_noetic/tutorials/panda.launch" ;;
+  cpp|python)
+    rosparam get /move_group/moveit_controller_manager | grep -qi fake || { echo '请先启动 Panda 教程的模拟控制器' >&2; exit 1; }
+    if [[ $1 == cpp ]]; then
+      exec roslaunch moveit_tutorials move_group_interface_tutorial.launch
+    fi
+    exec rosrun moveit_tutorials move_group_python_interface_tutorial.py ;;
+  *) exec "$@" ;;
+esac

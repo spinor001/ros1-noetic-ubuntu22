@@ -1,0 +1,7 @@
+1 x,y 413.38 -162.47 errors 0.092 0.458 lift 123.72 contacts 119
+2 x,y 465.65 -115.87 errors 0.462 0.914 lift 123.62 contacts 107
+3 x,y 505.7 -130.39 errors 0.524 0.829 lift 123.58 contacts 131
+4 x,y 457.42 -117.12 errors 0.134 0.416 lift 123.62 contacts 97
+5 x,y 411.8 -86.64 errors 0.147 0.611 lift 123.65 contacts 118
+vision_mm mean/max 0.2716800178907114 0.5240768107493381
+place_mm mean/max 0.6459471170212623 0.9144295567812222
